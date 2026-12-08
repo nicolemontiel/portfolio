@@ -1,8 +1,10 @@
-# Healthcare QA, implementation and operations portfolio
+# QA, implementation and data-quality portfolio
 
-**Nicole Montiel** · Quality assurance, implementation and business operations
+**Nicole Montiel** · Quality assurance, implementation and business operations for software products
 
-Case studies built on one **fictional** clinic, Maple Ridge Family Clinic, using **synthetic data only**. These are independent portfolio projects. They contain no employer, client or patient information.
+Three case studies covering the full software delivery cycle: **test it** (QA automation), **launch it** (implementation and data migration) and **improve it** (operations and data quality). Skills: Playwright, TypeScript, SQL, API testing, Python/pandas, Excel, GitHub Actions, UAT, requirements and go-live planning.
+
+The example scenario is one **fictional** clinic, Maple Ridge Family Clinic, using **synthetic data only**. These are independent portfolio projects. They contain no employer, client or patient information.
 
 | # | Case study | What it shows | Status |
 |---|---|---|---|

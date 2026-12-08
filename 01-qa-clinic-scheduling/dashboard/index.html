@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA Dashboard: Maple Ridge appointment scheduling (portfolio project)</title>
+<style>
+:root{--ink:#1b2730;--muted:#5a6873;--line:#e2e7eb;--surface:#fff;--bg:#f5f7f8;--brand:#1f5f6b;--good:#0aac23;--good-ink:#006c10;--bad:#dc3c3d;--bad-ink:#a4262c;--warn:#fbb315}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--surface);border-bottom:1px solid var(--line);padding:20px 32px}
+header h1{margin:0;font-size:22px}header p{margin:4px 0 0;color:var(--muted)}
+.disclose{background:#fff8e6;border:1px solid #f1d58a;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:14px}
+main{max-width:1180px;margin:0 auto;padding:24px 32px 48px}
+h2{font-size:17px;margin:32px 0 12px}h3{font-size:15px;margin:0 0 4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:860px){.grid2{grid-template-columns:1fr}main,header{padding-left:16px;padding-right:16px}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
+.meta,.muted{color:var(--muted);font-size:13px;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.tile{border:1px solid var(--line);border-radius:6px;padding:10px}.tl{margin:0;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.tv{margin:2px 0 0;font-size:26px;font-weight:650;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface)}th,td{text-align:left;}tbody th{white-space:nowrap}th,td{vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}thead th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.tablecard{border:1px solid var(--line);border-radius:8px;overflow-x:auto}
+.pill{display:inline-flex;gap:6px;align-items:center;white-space:nowrap;font-size:13px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid}
+.pill.good{color:var(--good-ink);border-color:var(--good);background:#eefaf0}.pill.bad{color:var(--bad-ink);border-color:var(--bad);background:#fdf0f0}.pill.neutral{color:var(--ink);border-color:#c2c2c2;background:#f4f4f4}
+.sev{font-weight:650}.sev-high{color:var(--bad-ink)}.sev-medium{color:#8a5a00}.sev-low{color:var(--muted)}
+.verdict{margin:8px 0 12px}.decision.nogo{border-left:4px solid var(--bad)}.decision.go{border-left:4px solid #c2c2c2}
+.bar-row{display:grid;grid-template-columns:160px 1fr 170px;gap:12px;align-items:center;margin:10px 0}.bar-label{font-size:14px}.bar-val{font-size:13px;color:var(--muted)}
+.bar{display:flex;gap:2px;height:14px}.seg{border-radius:4px;min-width:4px}.seg.good{background:var(--good)}.seg.bad{background:var(--bad)}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--muted)}.key{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+a{color:var(--brand)}footer{color:var(--muted);font-size:13px;margin-top:32px}
+@media(max-width:600px){.tiles{grid-template-columns:repeat(2,1fr)}.bar-row{grid-template-columns:1fr;gap:4px}.tv{font-size:22px}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head><body>
+<header>
+  <h1>QA Dashboard: appointment scheduling release candidate</h1>
+  <p>Maple Ridge Family Clinic (fictional) · patient registration, booking, cancellation, reminders</p>
+  <p class="disclose"><strong>Independent portfolio project.</strong> Fictional clinic, synthetic data. The five defects D1–D5 were <strong>planted on purpose</strong> in the "seeded" build to demonstrate detection; F-01 was found for real while building the cross-browser suite. Every number below is generated from Playwright's results files by <code>scripts/build-dashboard.mjs</code>.</p>
+</header>
+<main>
+  <h2>Release recommendation</h2>
+  <div class="grid2"><div class="card decision nogo"><h3>Release candidate (seeded build)</h3>
+    <p class="verdict"><span class="pill bad"><span aria-hidden="true">✕</span> No-go</span></p>
+    <table><caption class="sr-only">Release candidate (seeded build) release criteria</caption><thead><tr><th scope="col">Exit criterion</th><th scope="col">Result</th><th scope="col">Detail</th></tr></thead>
+    <tbody><tr><td>No open Critical or High defects</td><td><span class="pill bad"><span aria-hidden="true">✕</span> Not met</span></td><td>2 open: D1, D3</td></tr><tr><td>Automated pass rate at least 98%</td><td><span class="pill bad"><span aria-hidden="true">✕</span> Not met</span></td><td>83.8% (62 of 74)</td></tr><tr><td>Every requirement has executed tests</td><td><span class="pill good"><span aria-hidden="true">✓</span> Met</span></td><td>9 of 9</td></tr><tr><td>No automated accessibility violations</td><td><span class="pill bad"><span aria-hidden="true">✕</span> Not met</span></td><td>Violations found</td></tr><tr><td>Manual checks complete (exploratory, screen reader, UAT)</td><td><span class="pill neutral"><span aria-hidden="true">–</span> Pending</span></td><td>3 not yet executed</td></tr></tbody></table></div><div class="card decision go"><h3>After fixes (regression run)</h3>
+    <p class="verdict"><span class="pill neutral"><span aria-hidden="true">–</span> Ready for UAT, not production</span></p>
+    <table><caption class="sr-only">After fixes (regression run) release criteria</caption><thead><tr><th scope="col">Exit criterion</th><th scope="col">Result</th><th scope="col">Detail</th></tr></thead>
+    <tbody><tr><td>No open Critical or High defects</td><td><span class="pill good"><span aria-hidden="true">✓</span> Met</span></td><td>None open</td></tr><tr><td>Automated pass rate at least 98%</td><td><span class="pill good"><span aria-hidden="true">✓</span> Met</span></td><td>100.0% (74 of 74)</td></tr><tr><td>Every requirement has executed tests</td><td><span class="pill good"><span aria-hidden="true">✓</span> Met</span></td><td>9 of 9</td></tr><tr><td>No automated accessibility violations</td><td><span class="pill good"><span aria-hidden="true">✓</span> Met</span></td><td>None found</td></tr><tr><td>Manual checks complete (exploratory, screen reader, UAT)</td><td><span class="pill neutral"><span aria-hidden="true">–</span> Pending</span></td><td>3 not yet executed</td></tr></tbody></table></div></div>
+
+  <h2>Test execution</h2>
+  <div class="grid2"><div class="card build"><h3>Release candidate (seeded build)</h3>
+    <p class="meta">Run Dec 8, 2026, 12:20 PM · 94 s · 5 test projects</p>
+    <div class="tiles">
+      <div class="tile"><p class="tl">Executed</p><p class="tv">74</p></div>
+      <div class="tile"><p class="tl">Passed</p><p class="tv">62</p></div>
+      <div class="tile"><p class="tl">Failed</p><p class="tv">12</p></div>
+      <div class="tile"><p class="tl">Not run</p><p class="tv">0</p></div>
+    </div></div><div class="card build"><h3>After fixes (regression run)</h3>
+    <p class="meta">Run Dec 8, 2026, 12:19 PM · 53 s · 5 test projects</p>
+    <div class="tiles">
+      <div class="tile"><p class="tl">Executed</p><p class="tv">74</p></div>
+      <div class="tile"><p class="tl">Passed</p><p class="tv">74</p></div>
+      <div class="tile"><p class="tl">Failed</p><p class="tv">0</p></div>
+      <div class="tile"><p class="tl">Not run</p><p class="tv">0</p></div>
+    </div></div></div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="card"><h3>Results by test layer: release candidate</h3>
+      <p class="legend"><span><span class="key" style="background:var(--good)"></span>Passed</span><span><span class="key" style="background:var(--bad)"></span>Failed</span></p>
+      <div class="bar-row"><span class="bar-label">API</span>
+      <span class="bar" style="width:100%">
+        <span class="seg good" style="flex:36" title="API: 36 passed"></span><span class="seg bad" style="flex:5" title="API: 5 failed"></span>
+      </span><span class="bar-val">36 passed · <strong>5 failed</strong></span></div><div class="bar-row"><span class="bar-label">Database (SQL)</span>
+      <span class="bar" style="width:14.634146341463413%">
+        <span class="seg good" style="flex:4" title="Database (SQL): 4 passed"></span><span class="seg bad" style="flex:2" title="Database (SQL): 2 failed"></span>
+      </span><span class="bar-val">4 passed · <strong>2 failed</strong></span></div><div class="bar-row"><span class="bar-label">UI, cross-browser</span>
+      <span class="bar" style="width:58.536585365853654%">
+        <span class="seg good" style="flex:20" title="UI, cross-browser: 20 passed"></span><span class="seg bad" style="flex:4" title="UI, cross-browser: 4 failed"></span>
+      </span><span class="bar-val">20 passed · <strong>4 failed</strong></span></div><div class="bar-row"><span class="bar-label">Accessibility</span>
+      <span class="bar" style="width:7.317073170731707%">
+        <span class="seg good" style="flex:2" title="Accessibility: 2 passed"></span><span class="seg bad" style="flex:1" title="Accessibility: 1 failed"></span>
+      </span><span class="bar-val">2 passed · <strong>1 failed</strong></span></div></div>
+    <div class="card"><h3>Results by browser</h3>
+      <table><caption class="sr-only">Pass counts by browser and build</caption><thead><tr><th scope="col">Project</th><th scope="col">Candidate</th><th scope="col">After fixes</th></tr></thead><tbody><tr><th scope="row">API + SQL (no browser)</th><td><span class="pill bad"><span aria-hidden="true">✕</span> 40/47</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 47/47</span></td></tr><tr><th scope="row">Chromium</th><td><span class="pill bad"><span aria-hidden="true">✕</span> 7/9</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 9/9</span></td></tr><tr><th scope="row">Firefox</th><td><span class="pill bad"><span aria-hidden="true">✕</span> 5/6</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 6/6</span></td></tr><tr><th scope="row">WebKit (Safari engine)</th><td><span class="pill bad"><span aria-hidden="true">✕</span> 5/6</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 6/6</span></td></tr><tr><th scope="row">Mobile Chrome (Pixel 7 size)</th><td><span class="pill bad"><span aria-hidden="true">✕</span> 5/6</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 6/6</span></td></tr></tbody></table></div>
+  </div>
+
+  <h2>Defects</h2>
+  <div class="tablecard"><table><caption class="sr-only">Defect log with severity, priority and verification status</caption>
+    <thead><tr><th scope="col">ID</th><th scope="col">Defect and impact</th><th scope="col">Severity</th><th scope="col">Priority</th><th scope="col">Req.</th><th scope="col">Release candidate</th><th scope="col">After fixes</th><th scope="col">Evidence</th></tr></thead>
+    <tbody><tr><th scope="row">D1</th><td>Cancelling an appointment does not return the time slot to the schedule<br><span class="muted">Every cancellation silently removes a bookable time. The clinic loses capacity and patients see fewer openings than really exist.</span></td>
+      <td><span class="sev sev-high">High</span></td><td>P1</td><td>R7</td>
+      <td><span class="pill bad"><span aria-hidden="true">✕</span> Caught by 6 of 6 tests</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> Verified fixed (6 tests pass)</span></td><td><a href="../docs/defect-reports.md#d1">report</a> · <a href="../docs/evidence/D1_TC-UI-06_chromium.png">screenshot</a></td></tr><tr><th scope="row">D3</th><td>Duplicate patient check is case-sensitive, so the same email creates two patient records<br><span class="muted">Duplicate patient records split a person's history across two charts, a data-quality and patient-safety risk.</span></td>
+      <td><span class="sev sev-high">High</span></td><td>P2</td><td>R2</td>
+      <td><span class="pill bad"><span aria-hidden="true">✕</span> Caught by 2 of 2 tests</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> Verified fixed (2 tests pass)</span></td><td><a href="../docs/defect-reports.md#d3">report</a></td></tr><tr><th scope="row">D4</th><td>&quot;Reason for visit&quot; field has no programmatic label<br><span class="muted">Screen-reader users hear an unnamed text box (WCAG 1.3.1, 4.1.2). Blocks independent booking and creates accessibility compliance risk.</span></td>
+      <td><span class="sev sev-medium">Medium</span></td><td>P2</td><td>R9</td>
+      <td><span class="pill bad"><span aria-hidden="true">✕</span> Caught by 1 of 1 test</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> Verified fixed (1 test passes)</span></td><td><a href="../docs/defect-reports.md#d4">report</a> · <a href="../docs/evidence/D4_TC-A11Y-02_chromium.png">screenshot</a></td></tr><tr><th scope="row">D5</th><td>Slot search returns 500 server error for unreadable date input<br><span class="muted">Bad input crashes the request instead of returning a clear validation message. Only unparseable dates crash; 12/09/2026 is handled correctly.</span></td>
+      <td><span class="sev sev-medium">Medium</span></td><td>P3</td><td>R4</td>
+      <td><span class="pill bad"><span aria-hidden="true">✕</span> Caught by 2 of 3 tests</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> Verified fixed (3 tests pass)</span></td><td><a href="../docs/defect-reports.md#d5">report</a></td></tr><tr><th scope="row">D2</th><td>Reason for visit accepts 201 characters (limit is 200)<br><span class="muted">Off-by-one boundary error. Low direct harm, but signals the limit is not enforced consistently with the UI counter.</span></td>
+      <td><span class="sev sev-low">Low</span></td><td>P3</td><td>R6</td>
+      <td><span class="pill bad"><span aria-hidden="true">✕</span> Caught by 1 of 1 test</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> Verified fixed (1 test passes)</span></td><td><a href="../docs/defect-reports.md#d2">report</a></td></tr><tr><th scope="row">F-01</th><td>Date filter did not refresh available times in WebKit (Safari engine)<br><span class="muted">Found while building the cross-browser suite, not planted. The page listened only for the 'change' event; WebKit fired 'input' only when the date was filled. Fixed in both builds. Not confirmed on a physical Safari device.</span></td>
+      <td><span class="sev sev-medium">Medium</span></td><td>P2</td><td>R4</td>
+      <td><span class="muted">Not planted</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> Fixed in both builds</span></td><td><a href="../docs/defect-reports.md#f-01">report</a></td></tr></tbody></table></div>
+
+  <h2>Requirements coverage (traceability)</h2>
+  <div class="tablecard"><table><caption class="sr-only">Requirement to test traceability</caption>
+    <thead><tr><th scope="col">Req.</th><th scope="col">Requirement</th><th scope="col">Tests</th><th scope="col">Techniques</th><th scope="col">Release candidate</th><th scope="col">After fixes</th></tr></thead>
+    <tbody><tr><th scope="row">R1</th><td>Patient registration with required, valid fields</td><td>19</td><td>positive, negative</td><td><span class="pill good"><span aria-hidden="true">✓</span> 19 passed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 19 passed</span></td></tr><tr><th scope="row">R2</th><td>No duplicate patient records (email unique, ignoring case)</td><td>3</td><td>negative</td><td><span class="pill bad"><span aria-hidden="true">✕</span> 2 of 3 failed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 3 passed</span></td></tr><tr><th scope="row">R3</th><td>Phone is exactly 10 digits; date of birth is real, not in the future, not before 1900</td><td>10</td><td>positive, boundary</td><td><span class="pill good"><span aria-hidden="true">✓</span> 10 passed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 10 passed</span></td></tr><tr><th scope="row">R4</th><td>Slot search shows only open, future times; bad input returns a clear 400 error</td><td>8</td><td>positive, negative</td><td><span class="pill bad"><span aria-hidden="true">✕</span> 2 of 8 failed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 8 passed</span></td></tr><tr><th scope="row">R5</th><td>Booking rules: open future slot, no double-booking, known patient and slot</td><td>17</td><td>positive, negative</td><td><span class="pill good"><span aria-hidden="true">✓</span> 17 passed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 17 passed</span></td></tr><tr><th scope="row">R6</th><td>Reason for visit is required, 1–200 characters</td><td>5</td><td>boundary</td><td><span class="pill bad"><span aria-hidden="true">✕</span> 1 of 5 failed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 5 passed</span></td></tr><tr><th scope="row">R7</th><td>Online cancellation only more than 24 hours ahead; cancelled time returns to the schedule</td><td>9</td><td>positive, negative, boundary</td><td><span class="pill bad"><span aria-hidden="true">✕</span> 5 of 9 failed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 9 passed</span></td></tr><tr><th scope="row">R8</th><td>Stored data matches the API (appointment, slot status, reminders)</td><td>5</td><td>positive, negative</td><td><span class="pill bad"><span aria-hidden="true">✕</span> 1 of 5 failed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 5 passed</span></td></tr><tr><th scope="row">R9</th><td>Screens meet WCAG 2.1 A/AA and work by keyboard</td><td>3</td><td>a11y</td><td><span class="pill bad"><span aria-hidden="true">✕</span> 1 of 3 failed</span></td><td><span class="pill good"><span aria-hidden="true">✓</span> 3 passed</span></td></tr></tbody></table></div>
+  <p class="muted" style="margin-top:8px">Test counts include each browser a UI test runs in. A test can cover more than one requirement.</p>
+
+  <h2>Manual checks (not automated)</h2>
+  <div class="tablecard"><table><thead><tr><th scope="col">Check</th><th scope="col">Status</th></tr></thead>
+    <tbody><tr><td>Exploratory session (60 min, charter in docs/exploratory-charter.md)</td><td><span class="pill neutral"><span aria-hidden="true">–</span> Not yet executed</span></td></tr><tr><td>Screen-reader pass with NVDA on Windows</td><td><span class="pill neutral"><span aria-hidden="true">–</span> Not yet executed</span></td></tr><tr><td>UAT with clinic front-desk scenarios (docs/uat-plan.md)</td><td><span class="pill neutral"><span aria-hidden="true">–</span> Not yet executed</span></td></tr></tbody></table></div>
+
+  <footer>Generated Dec 8, 2026, 12:21 PM from results/seeded.json and results/fixed.json. Full Playwright HTML reports: reports/seeded, reports/fixed.</footer>
+</main></body></html>

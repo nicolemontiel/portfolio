@@ -1,0 +1,32 @@
+{
+  "seeded": {
+    "passed": 62,
+    "failed": 12,
+    "total": 74,
+    "verdict": "No-go",
+    "defectsCaught": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5"
+    ]
+  },
+  "fixed": {
+    "passed": 74,
+    "failed": 0,
+    "total": 74,
+    "verdict": "Ready for UAT, not production"
+  },
+  "evidence": {
+    "D4": [
+      "D4_TC-A11Y-02_chromium.png"
+    ],
+    "D1": [
+      "D1_TC-UI-06_chromium.png",
+      "D1_TC-UI-06_firefox.png",
+      "D1_TC-UI-06_webkit.png",
+      "D1_TC-UI-06_mobile-chrome.png"
+    ]
+  }
+}

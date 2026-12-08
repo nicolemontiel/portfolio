@@ -1,0 +1,32 @@
+{
+  "requirements": [
+    { "id": "R1", "title": "Patient registration with required, valid fields" },
+    { "id": "R2", "title": "No duplicate patient records (email unique, ignoring case)" },
+    { "id": "R3", "title": "Phone is exactly 10 digits; date of birth is real, not in the future, not before 1900" },
+    { "id": "R4", "title": "Slot search shows only open, future times; bad input returns a clear 400 error" },
+    { "id": "R5", "title": "Booking rules: open future slot, no double-booking, known patient and slot" },
+    { "id": "R6", "title": "Reason for visit is required, 1–200 characters" },
+    { "id": "R7", "title": "Online cancellation only more than 24 hours ahead; cancelled time returns to the schedule" },
+    { "id": "R8", "title": "Stored data matches the API (appointment, slot status, reminders)" },
+    { "id": "R9", "title": "Screens meet WCAG 2.1 A/AA and work by keyboard" }
+  ],
+  "defects": [
+    { "id": "D1", "seeded": true, "title": "Cancelling an appointment does not return the time slot to the schedule", "severity": "High", "priority": "P1", "requirement": "R7",
+      "impact": "Every cancellation silently removes a bookable time. The clinic loses capacity and patients see fewer openings than really exist." },
+    { "id": "D3", "seeded": true, "title": "Duplicate patient check is case-sensitive, so the same email creates two patient records", "severity": "High", "priority": "P2", "requirement": "R2",
+      "impact": "Duplicate patient records split a person's history across two charts, a data-quality and patient-safety risk." },
+    { "id": "D4", "seeded": true, "title": "\"Reason for visit\" field has no programmatic label", "severity": "Medium", "priority": "P2", "requirement": "R9",
+      "impact": "Screen-reader users hear an unnamed text box (WCAG 1.3.1, 4.1.2). Blocks independent booking and creates accessibility compliance risk." },
+    { "id": "D5", "seeded": true, "title": "Slot search returns 500 server error for unreadable date input", "severity": "Medium", "priority": "P3", "requirement": "R4",
+      "impact": "Bad input crashes the request instead of returning a clear validation message. Only unparseable dates crash; 12/09/2026 is handled correctly." },
+    { "id": "D2", "seeded": true, "title": "Reason for visit accepts 201 characters (limit is 200)", "severity": "Low", "priority": "P3", "requirement": "R6",
+      "impact": "Off-by-one boundary error. Low direct harm, but signals the limit is not enforced consistently with the UI counter." },
+    { "id": "F-01", "seeded": false, "title": "Date filter did not refresh available times in WebKit (Safari engine)", "severity": "Medium", "priority": "P2", "requirement": "R4",
+      "impact": "Found while building the cross-browser suite, not planted. The page listened only for the 'change' event; WebKit fired 'input' only when the date was filled. Fixed in both builds. Not confirmed on a physical Safari device." }
+  ],
+  "manualChecks": [
+    { "item": "Exploratory session (60 min, charter in docs/exploratory-charter.md)", "status": "Not yet executed" },
+    { "item": "Screen-reader pass with NVDA on Windows", "status": "Not yet executed" },
+    { "item": "UAT with clinic front-desk scenarios (docs/uat-plan.md)", "status": "Not yet executed" }
+  ]
+}

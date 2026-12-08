@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maple Ridge Family Clinic: Book an appointment (demo)</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <p class="brand">Maple Ridge Family Clinic</p>
+    <p class="demo-note">Fictional clinic. Demo app for a QA portfolio. Synthetic data only.</p>
+  </header>
+
+  <main>
+    <section id="register" aria-labelledby="register-h">
+      <h1 id="register-h">Create your patient account</h1>
+      <form id="register-form" novalidate>
+        <div class="row">
+          <div class="field"><label for="firstName">First name</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
+          <div class="field"><label for="lastName">Last name</label><input id="lastName" name="lastName" autocomplete="family-name" required></div>
+        </div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="row">
+          <div class="field"><label for="dob">Date of birth</label><input id="dob" name="dob" type="date" required></div>
+          <div class="field"><label for="phone">Mobile phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <p class="error" id="register-error" role="alert" hidden></p>
+        <button type="submit">Create account</button>
+      </form>
+    </section>
+
+    <section id="book" aria-labelledby="book-h" hidden>
+      <h1 id="book-h">Book an appointment</h1>
+      <p id="welcome"></p>
+      <form id="book-form" novalidate>
+        <div class="row">
+          <div class="field"><label for="provider">Provider</label><select id="provider" name="provider"></select></div>
+          <div class="field"><label for="date">Date</label><input id="date" name="date" type="date"></div>
+        </div>
+        <fieldset>
+          <legend>Available times</legend>
+          <div id="slots" class="slots"><p class="muted">Choose a provider and date.</p></div>
+        </fieldset>
+        <div class="field">
+          <label for="reason">Reason for visit</label>
+          <textarea id="reason" name="reason" rows="3" maxlength="400"></textarea>
+          <p class="muted"><span id="reason-count">0</span>/200 characters</p>
+        </div>
+        <p class="error" id="book-error" role="alert" hidden></p>
+        <button type="submit">Book appointment</button>
+      </form>
+      <p class="success" id="book-success" role="status" hidden></p>
+
+      <h2>My appointments</h2>
+      <table id="my-appts">
+        <caption class="sr-only">Your appointments</caption>
+        <thead><tr><th scope="col">When</th><th scope="col">Provider</th><th scope="col">Reason</th><th scope="col">Status</th><th scope="col"><span class="sr-only">Action</span></th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="error" id="cancel-error" role="alert" hidden></p>
+    </section>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

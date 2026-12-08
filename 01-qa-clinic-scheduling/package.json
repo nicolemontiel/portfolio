@@ -1,0 +1,20 @@
+{
+  "name": "qa-clinic-scheduling",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Independent QA portfolio project: test suite for a fictional clinic appointment-scheduling app (synthetic data).",
+  "type": "module",
+  "scripts": {
+    "start": "node app/server.js",
+    "start:fixed": "node --env-file-if-exists=.env app/server.js",
+    "test:seeded": "node scripts/run.mjs seeded",
+    "test:fixed": "node scripts/run.mjs fixed",
+    "test:all": "node scripts/run.mjs fixed && node scripts/run.mjs seeded && node scripts/build-dashboard.mjs",
+    "dashboard": "node scripts/build-dashboard.mjs",
+    "report": "playwright show-report reports/seeded"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2"
+  }
+}

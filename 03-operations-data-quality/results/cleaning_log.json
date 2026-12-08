@@ -1,0 +1,80 @@
+[
+  {
+    "rule": "R01",
+    "what": "Exact duplicate rows",
+    "rows": 150,
+    "action": "Removed (first copy kept)"
+  },
+  {
+    "rule": "R02",
+    "what": "Same appointment re-imported under a new ID",
+    "rows": 60,
+    "action": "Removed (lowest appointment_id kept)"
+  },
+  {
+    "rule": "R03",
+    "what": "Provider name variants mapped to the roster",
+    "rows": 1317,
+    "action": "Standardized to roster name and provider_id"
+  },
+  {
+    "rule": "R03b",
+    "what": "Provider names that could not be matched",
+    "rows": 0,
+    "action": "None found"
+  },
+  {
+    "rule": "R04",
+    "what": "Rows with UTC or US-format timestamps",
+    "rows": 6759,
+    "action": "Converted to clinic local time, YYYY-MM-DD HH:MM"
+  },
+  {
+    "rule": "R05",
+    "what": "End time before start time",
+    "rows": 45,
+    "action": "End reset to start + standard length for the type"
+  },
+  {
+    "rule": "R06",
+    "what": "Visit outside clinic hours",
+    "rows": 35,
+    "action": "Kept and flagged; excluded from fill-rate minutes only"
+  },
+  {
+    "rule": "R07",
+    "what": "Status typos and variants",
+    "rows": 586,
+    "action": "Mapped to 5 standard values"
+  },
+  {
+    "rule": "R08",
+    "what": "Blank status",
+    "rows": 88,
+    "action": "Set to Unknown; excluded from rate KPIs"
+  },
+  {
+    "rule": "R09",
+    "what": "Visit date passed but status still Scheduled",
+    "rows": 118,
+    "action": "Set to Unknown; excluded from rate KPIs"
+  },
+  {
+    "rule": "R10",
+    "what": "Blank booking channel",
+    "rows": 439,
+    "action": "163 set to Online (portal source); 276 left as Unknown"
+  },
+  {
+    "rule": "R11",
+    "what": "Blank booked-at timestamp",
+    "rows": 176,
+    "action": "Kept; lead time Unknown; excluded from lead-time KPIs"
+  },
+  {
+    "rule": "R12",
+    "what": "Reminder flag in month(s) [7] not trustworthy",
+    "rows": 1267,
+    "action": "Set to Unknown; excluded from reminder KPIs"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "queries_compared": 10,
+  "values_compared": 285,
+  "mismatches": 0,
+  "tolerance": 1e-09,
+  "match": true,
+  "details": []
+}

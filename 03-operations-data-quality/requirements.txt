@@ -1,0 +1,7 @@
+# Python 3.12. Install with: python -m pip install -r requirements.txt
+pandas==3.1.2
+numpy==2.5.4
+openpyxl==3.1.5
+tzdata==2026.6
+python-dateutil==2.9.0.post0
+et-xmlfile==2.0.0

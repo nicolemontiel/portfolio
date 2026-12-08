@@ -1,0 +1,33 @@
+{
+  "note": "Behaviour patterns designed into the generator. These are assumptions, not findings.",
+  "base_no_show_with_reminder_by_lead_band": {
+    "0-1 days": 0.04,
+    "2-7 days": 0.06,
+    "8-14 days": 0.08,
+    "15-30 days": 0.11,
+    "31+ days": 0.16
+  },
+  "no_reminder_odds_multiplier_for_bookings_2plus_days_ahead": 2.2,
+  "appointment_type_odds_multiplier": {
+    "New Patient": 1.2,
+    "Telehealth": 0.8
+  },
+  "month_odds_multiplier": {
+    "7": 1.1,
+    "8": 1.1,
+    "12": 1.15
+  },
+  "weekday_odds_multiplier_mon1_fri5": {
+    "1": 1.1,
+    "5": 1.05
+  },
+  "patient_random_effect_sd_logit": 0.5,
+  "text_consent_by_channel": {
+    "Phone": 0.88,
+    "In person": 0.9,
+    "Online": 0.55
+  },
+  "late_cancel_probability": "0.02 + 0.0006 x lead days, capped at 0.08",
+  "booking_channel_effect": "none (channel affects no-shows only through reminder coverage)",
+  "provider_effect": "none (providers differ only in appointment-type mix)"
+}

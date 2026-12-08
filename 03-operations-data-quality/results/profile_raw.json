@@ -1,0 +1,414 @@
+{
+  "source": "data/raw/appointments_raw.csv",
+  "rows": 14848,
+  "distinct_appointment_ids": 14698,
+  "fields": [
+    {
+      "field": "appointment_id",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 14698,
+      "top_values": []
+    },
+    {
+      "field": "patient_id",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 3822,
+      "top_values": []
+    },
+    {
+      "field": "provider_name",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 35,
+      "top_values": [
+        [
+          "Dr. Daniel Reyes",
+          2993
+        ],
+        [
+          "Dr. Amara Okafor",
+          2972
+        ],
+        [
+          "Dr. Helen Brooks",
+          2631
+        ],
+        [
+          "Marcus Lee, NP",
+          2510
+        ],
+        [
+          "Sofia Alvarez, PA",
+          2404
+        ],
+        [
+          "H. Brooks",
+          58
+        ]
+      ]
+    },
+    {
+      "field": "appointment_type",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 5,
+      "top_values": [
+        [
+          "Follow-up",
+          5405
+        ],
+        [
+          "Same-day Sick",
+          3027
+        ],
+        [
+          "Annual Physical",
+          2843
+        ],
+        [
+          "Telehealth",
+          1910
+        ],
+        [
+          "New Patient",
+          1663
+        ]
+      ]
+    },
+    {
+      "field": "booking_channel",
+      "rows": 14848,
+      "non_blank": 14400,
+      "completeness": 0.969828,
+      "distinct_values": 4,
+      "top_values": [
+        [
+          "Phone",
+          6926
+        ],
+        [
+          "Online",
+          5149
+        ],
+        [
+          "In person",
+          2325
+        ],
+        [
+          "",
+          448
+        ]
+      ]
+    },
+    {
+      "field": "source_system",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 2,
+      "top_values": [
+        [
+          "EHR",
+          9530
+        ],
+        [
+          "PORTAL",
+          5318
+        ]
+      ]
+    },
+    {
+      "field": "booked_at",
+      "rows": 14848,
+      "non_blank": 14669,
+      "completeness": 0.987945,
+      "distinct_values": 14230,
+      "top_values": []
+    },
+    {
+      "field": "appt_start",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 8780,
+      "top_values": []
+    },
+    {
+      "field": "appt_end",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 8870,
+      "top_values": []
+    },
+    {
+      "field": "status",
+      "rows": 14848,
+      "non_blank": 14759,
+      "completeness": 0.994006,
+      "distinct_values": 22,
+      "top_values": [
+        [
+          "Completed",
+          10460
+        ],
+        [
+          "Cancelled",
+          1633
+        ],
+        [
+          "No-Show",
+          1532
+        ],
+        [
+          "Late Cancel",
+          423
+        ],
+        [
+          "Compelted",
+          125
+        ],
+        [
+          "Scheduled",
+          119
+        ]
+      ]
+    },
+    {
+      "field": "reminder_sent",
+      "rows": 14848,
+      "non_blank": 14848,
+      "completeness": 1.0,
+      "distinct_values": 2,
+      "top_values": [
+        [
+          "Y",
+          8207
+        ],
+        [
+          "N",
+          6641
+        ]
+      ]
+    }
+  ],
+  "timestamp_formats": {
+    "booked_at": {
+      "blank": 179,
+      "local": 7895,
+      "us": 1517,
+      "utc": 5257
+    },
+    "appt_start": {
+      "local": 7996,
+      "us": 1534,
+      "utc": 5318
+    },
+    "appt_end": {
+      "local": 7996,
+      "us": 1534,
+      "utc": 5318
+    }
+  },
+  "reminder_by_month": [
+    {
+      "month": 1,
+      "eligible_bookings": 1072,
+      "recorded_rate": 0.725746,
+      "no_show_rate": 0.10687
+    },
+    {
+      "month": 2,
+      "eligible_bookings": 817,
+      "recorded_rate": 0.764994,
+      "no_show_rate": 0.113272
+    },
+    {
+      "month": 3,
+      "eligible_bookings": 987,
+      "recorded_rate": 0.74772,
+      "no_show_rate": 0.123236
+    },
+    {
+      "month": 4,
+      "eligible_bookings": 977,
+      "recorded_rate": 0.787103,
+      "no_show_rate": 0.13881
+    },
+    {
+      "month": 5,
+      "eligible_bookings": 1014,
+      "recorded_rate": 0.760355,
+      "no_show_rate": 0.122921
+    },
+    {
+      "month": 6,
+      "eligible_bookings": 1041,
+      "recorded_rate": 0.772334,
+      "no_show_rate": 0.133087
+    },
+    {
+      "month": 7,
+      "eligible_bookings": 1051,
+      "recorded_rate": 0.046622,
+      "no_show_rate": 0.136073
+    },
+    {
+      "month": 8,
+      "eligible_bookings": 959,
+      "recorded_rate": 0.715328,
+      "no_show_rate": 0.15251
+    },
+    {
+      "month": 9,
+      "eligible_bookings": 1010,
+      "recorded_rate": 0.751485,
+      "no_show_rate": 0.110169
+    },
+    {
+      "month": 10,
+      "eligible_bookings": 986,
+      "recorded_rate": 0.743408,
+      "no_show_rate": 0.117972
+    },
+    {
+      "month": 11,
+      "eligible_bookings": 843,
+      "recorded_rate": 0.766311,
+      "no_show_rate": 0.132597
+    },
+    {
+      "month": 12,
+      "eligible_bookings": 1012,
+      "recorded_rate": 0.738142,
+      "no_show_rate": 0.149798
+    }
+  ],
+  "checks": [
+    {
+      "check": "C-UNIQ-ROW",
+      "field": "whole row",
+      "dimension": "Uniqueness",
+      "description": "Row is an exact copy of an earlier row",
+      "rows_flagged": 150
+    },
+    {
+      "check": "C-UNIQ-APPT",
+      "field": "appointment",
+      "dimension": "Uniqueness",
+      "description": "Same patient, provider, start and booking time as another row, but a different appointment_id",
+      "rows_flagged": 60
+    },
+    {
+      "check": "C-COMP-CHANNEL",
+      "field": "booking_channel",
+      "dimension": "Completeness",
+      "description": "Booking channel is blank",
+      "rows_flagged": 448
+    },
+    {
+      "check": "C-COMP-BOOKED",
+      "field": "booked_at",
+      "dimension": "Completeness",
+      "description": "Booked-at timestamp is blank",
+      "rows_flagged": 179
+    },
+    {
+      "check": "C-COMP-STATUS",
+      "field": "status",
+      "dimension": "Completeness",
+      "description": "Status is blank",
+      "rows_flagged": 89
+    },
+    {
+      "check": "C-CONS-PROVIDER",
+      "field": "provider_name",
+      "dimension": "Consistency",
+      "description": "Provider name does not exactly match the provider roster",
+      "rows_flagged": 1338
+    },
+    {
+      "check": "C-VAL-PROVIDER",
+      "field": "provider_name",
+      "dimension": "Validity",
+      "description": "Provider name cannot be matched to anyone on the roster",
+      "rows_flagged": 0
+    },
+    {
+      "check": "C-VAL-TYPE",
+      "field": "appointment_type",
+      "dimension": "Validity",
+      "description": "Appointment type is not one of the 5 allowed types",
+      "rows_flagged": 0
+    },
+    {
+      "check": "C-VAL-END",
+      "field": "appt_end",
+      "dimension": "Validity",
+      "description": "End time is before start time",
+      "rows_flagged": 45
+    },
+    {
+      "check": "C-VAL-HOURS",
+      "field": "appt_start",
+      "dimension": "Validity",
+      "description": "Visit falls outside clinic hours (Mon-Fri 08:00-17:00)",
+      "rows_flagged": 35
+    },
+    {
+      "check": "C-VAL-DAY",
+      "field": "appt_start",
+      "dimension": "Validity",
+      "description": "Visit is on a weekend or clinic holiday",
+      "rows_flagged": 0
+    },
+    {
+      "check": "C-VAL-BOOKED",
+      "field": "booked_at",
+      "dimension": "Validity",
+      "description": "Booked after the visit started",
+      "rows_flagged": 0
+    },
+    {
+      "check": "C-VAL-STATUS",
+      "field": "status",
+      "dimension": "Validity",
+      "description": "Status is not one of the allowed values (typo or variant)",
+      "rows_flagged": 592
+    },
+    {
+      "check": "C-VAL-REMINDER",
+      "field": "reminder_sent",
+      "dimension": "Validity",
+      "description": "Reminder flag is not Y or N",
+      "rows_flagged": 0
+    },
+    {
+      "check": "C-CONS-FORMAT",
+      "field": "booked_at, appt_start, appt_end",
+      "dimension": "Consistency",
+      "description": "Timestamp is not in the standard local format YYYY-MM-DD HH:MM (UTC or US format)",
+      "rows_flagged": 6852
+    },
+    {
+      "check": "C-TIME-REMINDER",
+      "field": "reminder_sent",
+      "dimension": "Timeliness",
+      "description": "Month where the recorded reminder rate drops more than 25 points below the yearly median (flag not recorded in time)",
+      "rows_flagged": 1285
+    },
+    {
+      "check": "C-TIME-STATUS",
+      "field": "status",
+      "dimension": "Timeliness",
+      "description": "Visit happened before the extract but status is still 'Scheduled'",
+      "rows_flagged": 119
+    }
+  ]
+}

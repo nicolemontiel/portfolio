@@ -1,0 +1,138 @@
+entity,legacy_id,issue,disposition,owner,next_step,detail,status
+appointment,500381,before_cutover,rejected,Implementation specialist,Fix the export filter so it only includes appointments on or after go-live,Appointment is before the go-live cutover,Open
+appointment,500383,before_cutover,rejected,Implementation specialist,Fix the export filter so it only includes appointments on or after go-live,Appointment is before the go-live cutover,Open
+appointment,500384,before_cutover,rejected,Implementation specialist,Fix the export filter so it only includes appointments on or after go-live,Appointment is before the go-live cutover,Open
+appointment,500388,before_cutover,rejected,Implementation specialist,Fix the export filter so it only includes appointments on or after go-live,Appointment is before the go-live cutover,Open
+appointment,500390,before_cutover,rejected,Implementation specialist,Fix the export filter so it only includes appointments on or after go-live,Appointment is before the go-live cutover,Open
+appointment,500231,orphan_patient,rejected,Implementation specialist,Ask the legacy vendor why the patient is missing from the export,Patient ID 90267 is not in the patient export,Open
+appointment,500483,orphan_patient,rejected,Implementation specialist,Ask the legacy vendor why the patient is missing from the export,Patient ID 90570 is not in the patient export,Open
+appointment,500821,orphan_patient,rejected,Implementation specialist,Ask the legacy vendor why the patient is missing from the export,Patient ID 90846 is not in the patient export,Open
+appointment,501491,orphan_patient,rejected,Implementation specialist,Ask the legacy vendor why the patient is missing from the export,Patient ID 90472 is not in the patient export,Open
+appointment,501545,orphan_patient,rejected,Implementation specialist,Ask the legacy vendor why the patient is missing from the export,Patient ID 90879 is not in the patient export,Open
+appointment,502091,orphan_patient,rejected,Implementation specialist,Ask the legacy vendor why the patient is missing from the export,Patient ID 90947 is not in the patient export,Open
+appointment,500008,orphan_provider,rejected,Implementation specialist,Identify the provider (possible locum) with the practice manager,Provider ID 199 is not in the provider export,Open
+appointment,500279,orphan_provider,rejected,Implementation specialist,Identify the provider (possible locum) with the practice manager,Provider ID 199 is not in the provider export,Open
+appointment,500288,orphan_provider,rejected,Implementation specialist,Identify the provider (possible locum) with the practice manager,Provider ID 199 is not in the provider export,Open
+appointment,502278,orphan_provider,rejected,Implementation specialist,Identify the provider (possible locum) with the practice manager,Provider ID 199 is not in the provider export,Open
+appointment,500122,outside_clinic_hours,rejected,Front desk lead,Confirm the real time with the patient and rebook in clinic hours,"Time is outside clinic hours or not on the slot template (Mon-Fri, 9-12 and 1-5, on the hour)",Open
+appointment,500788,outside_clinic_hours,rejected,Front desk lead,Confirm the real time with the patient and rebook in clinic hours,"Time is outside clinic hours or not on the slot template (Mon-Fri, 9-12 and 1-5, on the hour)",Open
+appointment,501034,outside_clinic_hours,rejected,Front desk lead,Confirm the real time with the patient and rebook in clinic hours,"Time is outside clinic hours or not on the slot template (Mon-Fri, 9-12 and 1-5, on the hour)",Open
+appointment,501444,outside_clinic_hours,rejected,Front desk lead,Confirm the real time with the patient and rebook in clinic hours,"Time is outside clinic hours or not on the slot template (Mon-Fri, 9-12 and 1-5, on the hour)",Open
+appointment,500092,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10144 was rejected; appointment held with it,Open
+appointment,500174,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10185 was rejected; appointment held with it,Open
+appointment,500202,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10309 was rejected; appointment held with it,Open
+appointment,500206,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10915 was rejected; appointment held with it,Open
+appointment,500267,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 19089 was rejected; appointment held with it,Open
+appointment,500324,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10185 was rejected; appointment held with it,Open
+appointment,500344,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10535 was rejected; appointment held with it,Open
+appointment,500353,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10698 was rejected; appointment held with it,Open
+appointment,500433,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10259 was rejected; appointment held with it,Open
+appointment,500453,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10698 was rejected; appointment held with it,Open
+appointment,500476,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10209 was rejected; appointment held with it,Open
+appointment,500546,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10379 was rejected; appointment held with it,Open
+appointment,500597,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10657 was rejected; appointment held with it,Open
+appointment,500612,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10080 was rejected; appointment held with it,Open
+appointment,500625,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 19101 was rejected; appointment held with it,Open
+appointment,500654,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10379 was rejected; appointment held with it,Open
+appointment,500713,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10080 was rejected; appointment held with it,Open
+appointment,500757,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10585 was rejected; appointment held with it,Open
+appointment,500762,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 19089 was rejected; appointment held with it,Open
+appointment,500777,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10144 was rejected; appointment held with it,Open
+appointment,500872,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10862 was rejected; appointment held with it,Open
+appointment,500903,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10379 was rejected; appointment held with it,Open
+appointment,500926,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10080 was rejected; appointment held with it,Open
+appointment,500999,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10859 was rejected; appointment held with it,Open
+appointment,501020,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10657 was rejected; appointment held with it,Open
+appointment,501039,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10643 was rejected; appointment held with it,Open
+appointment,501081,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10643 was rejected; appointment held with it,Open
+appointment,501114,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10372 was rejected; appointment held with it,Open
+appointment,501143,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10185 was rejected; appointment held with it,Open
+appointment,501165,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10772 was rejected; appointment held with it,Open
+appointment,501204,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10643 was rejected; appointment held with it,Open
+appointment,501210,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10915 was rejected; appointment held with it,Open
+appointment,501213,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10657 was rejected; appointment held with it,Open
+appointment,501223,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10652 was rejected; appointment held with it,Open
+appointment,501241,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10859 was rejected; appointment held with it,Open
+appointment,501300,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10585 was rejected; appointment held with it,Open
+appointment,501496,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10842 was rejected; appointment held with it,Open
+appointment,501520,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10077 was rejected; appointment held with it,Open
+appointment,501548,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10209 was rejected; appointment held with it,Open
+appointment,501594,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10878 was rejected; appointment held with it,Open
+appointment,501623,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10372 was rejected; appointment held with it,Open
+appointment,501625,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10648 was rejected; appointment held with it,Open
+appointment,501631,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10772 was rejected; appointment held with it,Open
+appointment,501721,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10772 was rejected; appointment held with it,Open
+appointment,501732,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 19101 was rejected; appointment held with it,Open
+appointment,501790,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10772 was rejected; appointment held with it,Open
+appointment,501819,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10776 was rejected; appointment held with it,Open
+appointment,501828,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10240 was rejected; appointment held with it,Open
+appointment,501839,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10915 was rejected; appointment held with it,Open
+appointment,501842,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10772 was rejected; appointment held with it,Open
+appointment,501936,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10915 was rejected; appointment held with it,Open
+appointment,502098,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10185 was rejected; appointment held with it,Open
+appointment,502118,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 19101 was rejected; appointment held with it,Open
+appointment,502140,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10859 was rejected; appointment held with it,Open
+appointment,502156,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10878 was rejected; appointment held with it,Open
+appointment,502160,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10309 was rejected; appointment held with it,Open
+appointment,502230,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10652 was rejected; appointment held with it,Open
+appointment,502236,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 19089 was rejected; appointment held with it,Open
+appointment,502339,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10372 was rejected; appointment held with it,Open
+appointment,502410,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10657 was rejected; appointment held with it,Open
+appointment,502429,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10878 was rejected; appointment held with it,Open
+appointment,502432,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 19089 was rejected; appointment held with it,Open
+appointment,502474,patient_not_loaded,rejected,Front desk lead,Loads automatically once the patient record is fixed,Patient 10309 was rejected; appointment held with it,Open
+appointment,500165,provider_name_mismatch,flagged,Front desk lead,Confirm the right provider with the scheduler; correct in the new system if needed,"Provider ID 103 but the name on the appointment is ""Reyes, Ana""; loaded by ID, confirm with the scheduler",Open
+appointment,500228,provider_name_mismatch,flagged,Front desk lead,Confirm the right provider with the scheduler; correct in the new system if needed,"Provider ID 103 but the name on the appointment is ""Reyes, Ana""; loaded by ID, confirm with the scheduler",Open
+appointment,502367,provider_name_mismatch,flagged,Front desk lead,Confirm the right provider with the scheduler; correct in the new system if needed,"Provider ID 102 but the name on the appointment is ""Lee, Jordan""; loaded by ID, confirm with the scheduler",Open
+appointment,500436,provider_not_loaded,rejected,Practice manager,"Reassign these appointments to an active provider, then tell the patients",Provider 105 is not set up in the new system; needs reassignment,Open
+appointment,501734,provider_not_loaded,rejected,Practice manager,"Reassign these appointments to an active provider, then tell the patients",Provider 105 is not set up in the new system; needs reassignment,Open
+appointment,502180,provider_not_loaded,rejected,Practice manager,"Reassign these appointments to an active provider, then tell the patients",Provider 105 is not set up in the new system; needs reassignment,Open
+appointment,502266,provider_not_loaded,rejected,Practice manager,"Reassign these appointments to an active provider, then tell the patients",Provider 105 is not set up in the new system; needs reassignment,Open
+appointment,502375,provider_not_loaded,rejected,Practice manager,"Reassign these appointments to an active provider, then tell the patients",Provider 105 is not set up in the new system; needs reassignment,Open
+appointment,500340,slot_conflict,rejected,Front desk lead,Call the later-booked patient and offer a new time,Slot already booked by legacy appointment 500320; reschedule this patient,Open
+appointment,500570,slot_conflict,rejected,Front desk lead,Call the later-booked patient and offer a new time,Slot already booked by legacy appointment 500562; reschedule this patient,Open
+appointment,500784,slot_conflict,rejected,Front desk lead,Call the later-booked patient and offer a new time,Slot already booked by legacy appointment 500781; reschedule this patient,Open
+appointment,501271,slot_conflict,rejected,Front desk lead,Call the later-booked patient and offer a new time,Slot already booked by legacy appointment 501268; reschedule this patient,Open
+appointment,502006,slot_conflict,rejected,Front desk lead,Call the later-booked patient and offer a new time,Slot already booked by legacy appointment 501998; reschedule this patient,Open
+appointment,502478,slot_conflict,rejected,Front desk lead,Call the later-booked patient and offer a new time,Slot already booked by legacy appointment 502473; reschedule this patient,Open
+appointment,500178,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code PEND has no mapping,Open
+appointment,500356,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code TEL has no mapping,Open
+appointment,501030,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code TEL has no mapping,Open
+appointment,501157,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code PEND has no mapping,Open
+appointment,501787,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code PEND has no mapping,Open
+appointment,502054,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code WL has no mapping,Open
+appointment,502087,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code WL has no mapping,Open
+appointment,502353,status_unmapped,rejected,Practice manager,Decide per code: waitlist and phone holds are tracked outside the scheduler (see decision DEC-03),Status code WL has no mapping,Open
+patient,10259,dob_invalid,rejected,Front desk lead,Confirm date of birth from the patient chart or ID at next contact,Date of birth is not a real date,Open
+patient,10772,dob_invalid,rejected,Front desk lead,Confirm date of birth from the patient chart or ID at next contact,Date of birth is not a real date,Open
+patient,10144,dob_out_of_range,rejected,Front desk lead,Confirm date of birth; likely a century typo,Date of birth is in the future or before 1900,Open
+patient,10185,dob_out_of_range,rejected,Front desk lead,Confirm date of birth; likely a century typo,Date of birth is in the future or before 1900,Open
+patient,10209,dob_out_of_range,rejected,Front desk lead,Confirm date of birth; likely a century typo,Date of birth is in the future or before 1900,Open
+patient,10379,dob_out_of_range,rejected,Front desk lead,Confirm date of birth; likely a century typo,Date of birth is in the future or before 1900,Open
+patient,10080,email_invalid,rejected,Front desk lead,"Call the patient, confirm the email, update the legacy record",Email is not a valid address,Open
+patient,10309,email_invalid,rejected,Front desk lead,"Call the patient, confirm the email, update the legacy record",Email is not a valid address,Open
+patient,10643,email_invalid,rejected,Front desk lead,"Call the patient, confirm the email, update the legacy record",Email is not a valid address,Open
+patient,10657,email_invalid,rejected,Front desk lead,"Call the patient, confirm the email, update the legacy record",Email is not a valid address,Open
+patient,10842,email_invalid,rejected,Front desk lead,"Call the patient, confirm the email, update the legacy record",Email is not a valid address,Open
+patient,10862,email_invalid,rejected,Front desk lead,"Call the patient, confirm the email, update the legacy record",Email is not a valid address,Open
+patient,10878,email_invalid,rejected,Front desk lead,"Call the patient, confirm the email, update the legacy record",Email is not a valid address,Open
+patient,10240,email_missing,rejected,Front desk lead,"Call the patient, collect an email, update the legacy record before the final export",Email is blank; the new system requires one,Open
+patient,10535,email_missing,rejected,Front desk lead,"Call the patient, collect an email, update the legacy record before the final export",Email is blank; the new system requires one,Open
+patient,10648,email_missing,rejected,Front desk lead,"Call the patient, collect an email, update the legacy record before the final export",Email is blank; the new system requires one,Open
+patient,10652,email_missing,rejected,Front desk lead,"Call the patient, collect an email, update the legacy record before the final export",Email is blank; the new system requires one,Open
+patient,10859,email_missing,rejected,Front desk lead,"Call the patient, collect an email, update the legacy record before the final export",Email is blank; the new system requires one,Open
+patient,10915,email_missing,rejected,Front desk lead,"Call the patient, collect an email, update the legacy record before the final export",Email is blank; the new system requires one,Open
+patient,19089,email_shared,rejected,Practice manager,Decide how family members who share one email are registered (see decision DEC-05),Email already belongs to patient 10848 (different person); new system needs a unique email,Open
+patient,19093,email_shared,rejected,Practice manager,Decide how family members who share one email are registered (see decision DEC-05),Email already belongs to patient 10617 (different person); new system needs a unique email,Open
+patient,19101,email_shared,rejected,Practice manager,Decide how family members who share one email are registered (see decision DEC-05),Email already belongs to patient 10082 (different person); new system needs a unique email,Open
+patient,10077,phone_invalid,rejected,Front desk lead,Call or email the patient for a working 10-digit phone number,Phone does not have 10 digits,Open
+patient,10372,phone_invalid,rejected,Front desk lead,Call or email the patient for a working 10-digit phone number,Phone does not have 10 digits,Open
+patient,10585,phone_invalid,rejected,Front desk lead,Call or email the patient for a working 10-digit phone number,Phone does not have 10 digits,Open
+patient,10698,phone_invalid,rejected,Front desk lead,Call or email the patient for a working 10-digit phone number,Phone does not have 10 digits,Open
+patient,10776,phone_invalid,rejected,Front desk lead,Call or email the patient for a working 10-digit phone number,Phone does not have 10 digits,Open
+patient,19059,possible_duplicate,flagged,Practice manager,Compare the two records; merge in the new system only if they are the same person,Same name and date of birth as patient 10181 but a different email; review before go-live,Open
+patient,19065,possible_duplicate,flagged,Practice manager,Compare the two records; merge in the new system only if they are the same person,Same name and date of birth as patient 10624 but a different email; review before go-live,Open
+patient,19068,possible_duplicate,flagged,Practice manager,Compare the two records; merge in the new system only if they are the same person,Same name and date of birth as patient 10100 but a different email; review before go-live,Open
+patient,19072,possible_duplicate,flagged,Practice manager,Compare the two records; merge in the new system only if they are the same person,Same name and date of birth as patient 10104 but a different email; review before go-live,Open
+patient,19080,possible_duplicate,flagged,Practice manager,Compare the two records; merge in the new system only if they are the same person,Same name and date of birth as patient 10302 but a different email; review before go-live,Open
+provider,105,provider_inactive,rejected,Practice manager,No action if the provider has left; their open appointments are listed separately,Provider is inactive in the legacy system and is not set up in the new one,Open

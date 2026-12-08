@@ -1,0 +1,29 @@
+{
+  "note": "SHA-256 (first 16 hex) of every generated file; two runs should match.",
+  "files": {
+    "dashboard/index.html": "84657ac30da05055",
+    "data/clean/appointments_clean.csv": "3c66c380056e6234",
+    "data/raw/appointments_raw.csv": "f0782ec9a1d8af4b",
+    "data/reference/appointment_types.csv": "2a14e3deabf5d5e7",
+    "data/reference/clinic_closures.csv": "a89d9cc0040187e4",
+    "data/reference/provider_schedule.csv": "b4ff5878a98cb532",
+    "data/reference/provider_time_off.csv": "ae48e53aa9b2a78e",
+    "data/reference/providers.csv": "fd3e294be5560f68",
+    "data/truth/generator_settings.json": "03c075579a19ba43",
+    "data/truth/planted_issues_truth.json": "32925bf4054ed7ca",
+    "excel/maple_ridge_no_shows.xlsx": "0280a42f1fddf920",
+    "results/cleaning_log.json": "99bbc1d3a3906d3b",
+    "results/crosscheck.json": "10548881d92ce96d",
+    "results/detection_check.json": "24dcd08227d86296",
+    "results/dq_detections.json": "a9f4a7ad55b5adc7",
+    "results/kpis.json": "98d7b97be0d8bc92",
+    "results/kpis_pandas.json": "1dcc578dd626e00c",
+    "results/profile_clean.json": "817004cc9b4fedf4",
+    "results/profile_raw.json": "97b492862ad7300d",
+    "results/simulation.json": "932c36f0eca2a8f8",
+    "docs/planted-issues.md": "5bbd961f49cb9a26",
+    "docs/data-quality-assessment.md": "d6e436b51eb4e713",
+    "docs/kpi-results.md": "3cf66189f4d5b494",
+    "docs/simulation.md": "29a8331e8caa6e98"
+  }
+}

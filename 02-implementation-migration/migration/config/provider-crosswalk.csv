@@ -1,0 +1,5 @@
+legacy_prov_id,new_provider_name,new_specialty,match_last_name,note
+101,Dr. Ana Reyes,Family Medicine,reyes,Primary record
+102,Dr. Sam Okafor,Pediatrics,okafor,
+103,"Jordan Lee, NP",Family Medicine,lee,
+104,Dr. Ana Reyes,Family Medicine,reyes,Duplicate legacy record for Dr. Reyes (confirmed in discovery). Merge into 101.

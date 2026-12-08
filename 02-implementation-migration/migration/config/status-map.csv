@@ -1,0 +1,5 @@
+legacy_status,new_status,meaning
+SCH,booked,Scheduled
+CNF,booked,Confirmed by patient
+CAN,cancelled,Cancelled by clinic or patient
+CXL,cancelled,Cancelled (older code; same meaning as CAN)

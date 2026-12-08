@@ -1,0 +1,12 @@
+# SHA-256 (first 16 hex) of every generated file. Same seed + same code = same fingerprint.
+39f6878900b2cabb  data/legacy/patients.csv
+929da4bc31fb7b89  data/legacy/providers.csv
+c334b625339c9642  data/legacy/appointments.csv
+b79ed15079739966  data/ground-truth/planted-issues.json
+ee406d6ffdc97484  docs/planted-issues.md
+a757ba893b743d91  results/validation.json
+55a57667465a252e  results/exception-worklist.csv
+c92ae1a669552466  dashboard/index.html
+d88b77c955876484  docs/milestone-plan.md
+2b3e4e0f502da965  docs/risk-register.md
+deb7fb12e24d3a99  docs/decision-log.md

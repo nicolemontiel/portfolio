@@ -1,0 +1,415 @@
+{
+  "engine": "SQLite",
+  "source": "data/clean/clinic.db",
+  "queries": {
+    "01_overall": [
+      {
+        "clean_rows": 14638,
+        "known_status": 14432,
+        "unknown_status": 206,
+        "completed": 10749,
+        "no_shows": 1587,
+        "late_cancels": 438,
+        "cancellations": 1658,
+        "no_show_rate": 0.1286478599,
+        "late_cancel_rate": 0.0342883983,
+        "cancellation_rate": 0.145232816,
+        "median_lead_time_days": 16.0,
+        "avg_lead_time_days": 20.1227036881,
+        "available_minutes": 411840,
+        "scheduled_minutes": 332760,
+        "completed_minutes": 274400,
+        "lost_minutes": 58420,
+        "fill_rate": 0.807983683,
+        "utilization_rate": 0.6662781663,
+        "lost_provider_hours": 973.6666666667
+      }
+    ],
+    "02_by_provider": [
+      {
+        "provider_id": "PR01",
+        "provider_name": "Dr. Amara Okafor",
+        "rate_base": 2686,
+        "no_shows": 363,
+        "no_show_rate": 0.1351451973,
+        "long_lead_share": 0.5401432341,
+        "fill_rate": 0.8122829861
+      },
+      {
+        "provider_id": "PR02",
+        "provider_name": "Dr. Daniel Reyes",
+        "rate_base": 2748,
+        "no_shows": 400,
+        "no_show_rate": 0.1455604076,
+        "long_lead_share": 0.5259668508,
+        "fill_rate": 0.8078097731
+      },
+      {
+        "provider_id": "PR03",
+        "provider_name": "Dr. Helen Brooks",
+        "rate_base": 2392,
+        "no_shows": 359,
+        "no_show_rate": 0.150083612,
+        "long_lead_share": 0.6459127488,
+        "fill_rate": 0.8184991274
+      },
+      {
+        "provider_id": "PR04",
+        "provider_name": "Marcus Lee, NP",
+        "rate_base": 2299,
+        "no_shows": 226,
+        "no_show_rate": 0.0983036103,
+        "long_lead_share": 0.2738461538,
+        "fill_rate": 0.7849178404
+      },
+      {
+        "provider_id": "PR05",
+        "provider_name": "Sofia Alvarez, PA",
+        "rate_base": 2211,
+        "no_shows": 239,
+        "no_show_rate": 0.1080958842,
+        "long_lead_share": 0.402478201,
+        "fill_rate": 0.8113262911
+      }
+    ],
+    "03_by_appointment_type": [
+      {
+        "appointment_type": "Annual Physical",
+        "rate_base": 2316,
+        "no_shows": 451,
+        "no_show_rate": 0.1947322971,
+        "avg_lead_time_days": 47.3190559441
+      },
+      {
+        "appointment_type": "Follow-up",
+        "rate_base": 4512,
+        "no_shows": 637,
+        "no_show_rate": 0.141179078,
+        "avg_lead_time_days": 17.4361104873
+      },
+      {
+        "appointment_type": "New Patient",
+        "rate_base": 1388,
+        "no_shows": 246,
+        "no_show_rate": 0.1772334294,
+        "avg_lead_time_days": 22.220043573
+      },
+      {
+        "appointment_type": "Same-day Sick",
+        "rate_base": 2501,
+        "no_shows": 121,
+        "no_show_rate": 0.0483806477,
+        "avg_lead_time_days": 0.3079107505
+      },
+      {
+        "appointment_type": "Telehealth",
+        "rate_base": 1619,
+        "no_shows": 132,
+        "no_show_rate": 0.0815318098,
+        "avg_lead_time_days": 4.97375
+      }
+    ],
+    "04_by_channel": [
+      {
+        "booking_channel": "In person",
+        "rate_base": 1925,
+        "no_shows": 263,
+        "no_show_rate": 0.1366233766,
+        "reminder_coverage": 0.9009174312
+      },
+      {
+        "booking_channel": "Online",
+        "rate_base": 4473,
+        "no_shows": 686,
+        "no_show_rate": 0.1533646322,
+        "reminder_coverage": 0.5385283893
+      },
+      {
+        "booking_channel": "Phone",
+        "rate_base": 5713,
+        "no_shows": 607,
+        "no_show_rate": 0.106248906,
+        "reminder_coverage": 0.8861400894
+      },
+      {
+        "booking_channel": "Unknown",
+        "rate_base": 225,
+        "no_shows": 31,
+        "no_show_rate": 0.1377777778,
+        "reminder_coverage": 0.8671328671
+      }
+    ],
+    "05_by_month": [
+      {
+        "appt_month": "2025-01",
+        "rate_base": 1166,
+        "no_shows": 124,
+        "no_show_rate": 0.1063464837,
+        "reminder_coverage": 0.7235023041,
+        "fill_rate": 0.8180379747
+      },
+      {
+        "appt_month": "2025-02",
+        "rate_base": 862,
+        "no_shows": 99,
+        "no_show_rate": 0.1148491879,
+        "reminder_coverage": 0.7721893491,
+        "fill_rate": 0.8053278689
+      },
+      {
+        "appt_month": "2025-03",
+        "rate_base": 1042,
+        "no_shows": 129,
+        "no_show_rate": 0.1238003839,
+        "reminder_coverage": 0.7456359102,
+        "fill_rate": 0.8202380952
+      },
+      {
+        "appt_month": "2025-04",
+        "rate_base": 1045,
+        "no_shows": 145,
+        "no_show_rate": 0.1387559809,
+        "reminder_coverage": 0.7895392279,
+        "fill_rate": 0.8101851852
+      },
+      {
+        "appt_month": "2025-05",
+        "rate_base": 1069,
+        "no_shows": 131,
+        "no_show_rate": 0.1225444341,
+        "reminder_coverage": 0.7573529412,
+        "fill_rate": 0.8006756757
+      },
+      {
+        "appt_month": "2025-06",
+        "rate_base": 1064,
+        "no_shows": 142,
+        "no_show_rate": 0.1334586466,
+        "reminder_coverage": 0.7622027534,
+        "fill_rate": 0.7994444444
+      },
+      {
+        "appt_month": "2025-07",
+        "rate_base": 1078,
+        "no_shows": 149,
+        "no_show_rate": 0.1382189239,
+        "reminder_coverage": null,
+        "fill_rate": 0.8338888889
+      },
+      {
+        "appt_month": "2025-08",
+        "rate_base": 1022,
+        "no_shows": 158,
+        "no_show_rate": 0.1545988258,
+        "reminder_coverage": 0.7150192555,
+        "fill_rate": 0.8230676329
+      },
+      {
+        "appt_month": "2025-09",
+        "rate_base": 1048,
+        "no_shows": 116,
+        "no_show_rate": 0.1106870229,
+        "reminder_coverage": 0.7439903846,
+        "fill_rate": 0.8171296296
+      },
+      {
+        "appt_month": "2025-10",
+        "rate_base": 1074,
+        "no_shows": 127,
+        "no_show_rate": 0.1182495345,
+        "reminder_coverage": 0.7459324155,
+        "fill_rate": 0.8130630631
+      },
+      {
+        "appt_month": "2025-11",
+        "rate_base": 890,
+        "no_shows": 120,
+        "no_show_rate": 0.1348314607,
+        "reminder_coverage": 0.7558823529,
+        "fill_rate": 0.8319672131
+      },
+      {
+        "appt_month": "2025-12",
+        "rate_base": 976,
+        "no_shows": 147,
+        "no_show_rate": 0.1506147541,
+        "reminder_coverage": 0.730506156,
+        "fill_rate": 0.7297149123
+      }
+    ],
+    "06_by_lead_time_band": [
+      {
+        "lead_time_band": "0-1 days",
+        "rate_base": 2744,
+        "no_shows": 135,
+        "no_show_rate": 0.0491982507
+      },
+      {
+        "lead_time_band": "2-7 days",
+        "rate_base": 1381,
+        "no_shows": 125,
+        "no_show_rate": 0.0905141202
+      },
+      {
+        "lead_time_band": "8-14 days",
+        "rate_base": 2172,
+        "no_shows": 244,
+        "no_show_rate": 0.1123388582
+      },
+      {
+        "lead_time_band": "15-30 days",
+        "rate_base": 3394,
+        "no_shows": 529,
+        "no_show_rate": 0.1558632882
+      },
+      {
+        "lead_time_band": "31+ days",
+        "rate_base": 2492,
+        "no_shows": 546,
+        "no_show_rate": 0.2191011236
+      },
+      {
+        "lead_time_band": "Unknown",
+        "rate_base": 153,
+        "no_shows": 8,
+        "no_show_rate": 0.0522875817
+      }
+    ],
+    "07_by_reminder": [
+      {
+        "reminder_sent": "Y",
+        "rate_base": 6429,
+        "no_shows": 793,
+        "no_show_rate": 0.1233473324
+      },
+      {
+        "reminder_sent": "N",
+        "rate_base": 2156,
+        "no_shows": 512,
+        "no_show_rate": 0.2374768089
+      }
+    ],
+    "08_lead_time_by_reminder": [
+      {
+        "lead_time_band": "2-7 days",
+        "reminder_sent": "Y",
+        "rate_base": 902,
+        "no_shows": 69,
+        "no_show_rate": 0.0764966741
+      },
+      {
+        "lead_time_band": "2-7 days",
+        "reminder_sent": "N",
+        "rate_base": 355,
+        "no_shows": 42,
+        "no_show_rate": 0.1183098592
+      },
+      {
+        "lead_time_band": "8-14 days",
+        "reminder_sent": "Y",
+        "rate_base": 1508,
+        "no_shows": 146,
+        "no_show_rate": 0.0968169761
+      },
+      {
+        "lead_time_band": "8-14 days",
+        "reminder_sent": "N",
+        "rate_base": 470,
+        "no_shows": 79,
+        "no_show_rate": 0.1680851064
+      },
+      {
+        "lead_time_band": "15-30 days",
+        "reminder_sent": "Y",
+        "rate_base": 2368,
+        "no_shows": 273,
+        "no_show_rate": 0.1152871622
+      },
+      {
+        "lead_time_band": "15-30 days",
+        "reminder_sent": "N",
+        "rate_base": 731,
+        "no_shows": 207,
+        "no_show_rate": 0.2831737346
+      },
+      {
+        "lead_time_band": "31+ days",
+        "reminder_sent": "Y",
+        "rate_base": 1651,
+        "no_shows": 305,
+        "no_show_rate": 0.1847365233
+      },
+      {
+        "lead_time_band": "31+ days",
+        "reminder_sent": "N",
+        "rate_base": 600,
+        "no_shows": 184,
+        "no_show_rate": 0.3066666667
+      }
+    ],
+    "09_channel_by_reminder": [
+      {
+        "booking_channel": "In person",
+        "reminder_sent": "Y",
+        "rate_base": 1473,
+        "no_shows": 184,
+        "no_show_rate": 0.1249151392
+      },
+      {
+        "booking_channel": "In person",
+        "reminder_sent": "N",
+        "rate_base": 162,
+        "no_shows": 42,
+        "no_show_rate": 0.2592592593
+      },
+      {
+        "booking_channel": "Online",
+        "reminder_sent": "Y",
+        "rate_base": 1859,
+        "no_shows": 223,
+        "no_show_rate": 0.1199569661
+      },
+      {
+        "booking_channel": "Online",
+        "reminder_sent": "N",
+        "rate_base": 1593,
+        "no_shows": 374,
+        "no_show_rate": 0.23477715
+      },
+      {
+        "booking_channel": "Phone",
+        "reminder_sent": "Y",
+        "rate_base": 2973,
+        "no_shows": 370,
+        "no_show_rate": 0.1244534141
+      },
+      {
+        "booking_channel": "Phone",
+        "reminder_sent": "N",
+        "rate_base": 382,
+        "no_shows": 88,
+        "no_show_rate": 0.2303664921
+      }
+    ],
+    "10_reports_disagree": [
+      {
+        "method": "A. Raw rows, exact \"No-Show\" over all rows",
+        "numerator": 1532,
+        "denominator": 14848,
+        "no_show_rate": 0.1031788793
+      },
+      {
+        "method": "B. Raw rows, any spelling of no-show over exact \"Completed\" + \"No-Show\"",
+        "numerator": 1600,
+        "denominator": 11992,
+        "no_show_rate": 0.1334222815
+      },
+      {
+        "method": "C. Cleaned data, No-shows over Completed + No-shows (agreed definition)",
+        "numerator": 1587,
+        "denominator": 12336,
+        "no_show_rate": 0.1286478599
+      }
+    ]
+  }
+}

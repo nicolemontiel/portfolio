@@ -1,0 +1,6 @@
+provider_id,provider_name,role,working_weekdays
+PR01,Dr. Amara Okafor,MD,1 2 3 4
+PR02,Dr. Daniel Reyes,MD,1 2 3 5
+PR03,Dr. Helen Brooks,DO,2 3 4 5
+PR04,"Marcus Lee, NP",NP,1 3 5
+PR05,"Sofia Alvarez, PA",PA,2 4 5

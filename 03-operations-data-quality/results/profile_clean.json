@@ -1,0 +1,39 @@
+{
+  "source": "data/clean/appointments_clean.csv",
+  "rows": 14638,
+  "raw_rows": 14848,
+  "rows_removed": 210,
+  "checks_after": {
+    "C-UNIQ-ROW": 0,
+    "C-UNIQ-APPT": 0,
+    "C-COMP-CHANNEL": 276,
+    "C-COMP-BOOKED": 176,
+    "C-COMP-STATUS": 88,
+    "C-CONS-PROVIDER": 0,
+    "C-VAL-PROVIDER": 0,
+    "C-VAL-TYPE": 0,
+    "C-VAL-END": 0,
+    "C-VAL-HOURS": 35,
+    "C-VAL-DAY": 0,
+    "C-VAL-BOOKED": 0,
+    "C-VAL-STATUS": 0,
+    "C-VAL-REMINDER": 0,
+    "C-CONS-FORMAT": 0,
+    "C-TIME-REMINDER": 0,
+    "C-TIME-STATUS": 0
+  },
+  "status_counts": {
+    "Completed": 10749,
+    "No-show": 1587,
+    "Cancelled": 1658,
+    "Late cancel": 438,
+    "Unknown": 206
+  },
+  "channel_by_source_raw": {
+    "EHR|(blank)": 279,
+    "EHR|In person": 2325,
+    "EHR|Phone": 6926,
+    "PORTAL|(blank)": 169,
+    "PORTAL|Online": 5149
+  }
+}

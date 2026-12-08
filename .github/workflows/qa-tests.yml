@@ -31,3 +31,32 @@ jobs:
             01-qa-clinic-scheduling/dashboard
             01-qa-clinic-scheduling/reports
             01-qa-clinic-scheduling/results
+
+  migration:
+    name: 02 implementation - migration + SQL validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: 02-implementation-migration
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm run determinism
+
+  data-quality:
+    name: 03 operations - data quality + KPIs
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: 03-operations-data-quality
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/run_all.py

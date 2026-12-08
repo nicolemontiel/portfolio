@@ -1,0 +1,17 @@
+{
+  "_note": "Configuration workbook values used by the migration. Fictional clinic. See docs/configuration-workbook.md.",
+  "clinic": "Maple Ridge Family Clinic (fictional)",
+  "legacy_export_date": "2026-12-04",
+  "legacy_export_note": "Mock migration 1 uses an export taken on this date, with the same filter planned for the final export (appointments on or after go-live).",
+  "cutover_local": "2027-01-11 08:00",
+  "go_live_day_blocked": "2027-01-11",
+  "utc_offset_hours": 6,
+  "utc_offset_note": "Clinic time is US Central (UTC-6 in winter). The migrated window ends before daylight saving starts on 2027-03-14, so one fixed offset is correct here.",
+  "slot_window_start": "2027-01-12",
+  "slot_window_end": "2027-03-12",
+  "slot_weekdays": "1,2,3,4,5",
+  "slot_hours": "9,10,11,13,14,15,16",
+  "reason_max_chars": 200,
+  "dob_min": "1900-01-01",
+  "migrated_by": "migration-run"
+}

@@ -1,0 +1,140 @@
+{
+  "planted_issues": 12,
+  "detected": 12,
+  "issues": [
+    {
+      "issue": "PI-01",
+      "title": "Missing booking channel",
+      "check": "C-COMP-CHANNEL",
+      "planted_rows": 448,
+      "flagged_rows": 448,
+      "planted_and_flagged": 448,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-02",
+      "title": "Missing booked-at timestamp",
+      "check": "C-COMP-BOOKED",
+      "planted_rows": 179,
+      "flagged_rows": 179,
+      "planted_and_flagged": 179,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-03",
+      "title": "Missing status",
+      "check": "C-COMP-STATUS",
+      "planted_rows": 89,
+      "flagged_rows": 89,
+      "planted_and_flagged": 89,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-04",
+      "title": "Exact duplicate rows",
+      "check": "C-UNIQ-ROW",
+      "planted_rows": 150,
+      "flagged_rows": 150,
+      "planted_and_flagged": 150,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-05",
+      "title": "Same appointment re-imported under a new ID",
+      "check": "C-UNIQ-APPT",
+      "planted_rows": 60,
+      "flagged_rows": 60,
+      "planted_and_flagged": 60,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-06",
+      "title": "Provider name variants (case, titles, Last, First)",
+      "check": "C-CONS-PROVIDER",
+      "planted_rows": 1338,
+      "flagged_rows": 1338,
+      "planted_and_flagged": 1338,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-07",
+      "title": "End time before start time",
+      "check": "C-VAL-END",
+      "planted_rows": 45,
+      "flagged_rows": 45,
+      "planted_and_flagged": 45,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-08",
+      "title": "Start time outside clinic hours",
+      "check": "C-VAL-HOURS",
+      "planted_rows": 35,
+      "flagged_rows": 35,
+      "planted_and_flagged": 35,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-09",
+      "title": "Status typos and variants",
+      "check": "C-VAL-STATUS",
+      "planted_rows": 592,
+      "flagged_rows": 592,
+      "planted_and_flagged": 592,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-10",
+      "title": "Mixed date formats and time zones",
+      "check": "C-CONS-FORMAT",
+      "planted_rows": 6852,
+      "flagged_rows": 6852,
+      "planted_and_flagged": 6852,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-11",
+      "title": "Reminder flag unreliable for one month (July)",
+      "check": "C-TIME-REMINDER",
+      "planted_rows": 1285,
+      "flagged_rows": 1285,
+      "planted_and_flagged": 1285,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    },
+    {
+      "issue": "PI-12",
+      "title": "Stale status: visits before the extract still 'Scheduled'",
+      "check": "C-TIME-STATUS",
+      "planted_rows": 119,
+      "flagged_rows": 119,
+      "planted_and_flagged": 119,
+      "missed": 0,
+      "extra_flagged": 0,
+      "status": "Detected"
+    }
+  ],
+  "other_checks_with_findings": {},
+  "caveat": "The same builder planted the issues and wrote the checks, so full detection is expected. It shows the checks work, not that they would find unknown problems in real data."
+}

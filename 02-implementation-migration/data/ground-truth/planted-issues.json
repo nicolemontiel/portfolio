@@ -1,0 +1,1031 @@
+{
+  "_note": "ANSWER KEY. Synthetic data. Every problem planted on purpose. The migration does not read this file; scripts/validate.mjs uses it to score detection.",
+  "seed": 20270111,
+  "count": 128,
+  "issues": [
+    {
+      "id": "PI-001",
+      "entity": "appointment",
+      "legacy_id": 500008,
+      "type": "Orphan appointment: unknown provider ID",
+      "expected_issue": "orphan_provider",
+      "detail": "PROV_ID 199 not in providers.csv"
+    },
+    {
+      "id": "PI-002",
+      "entity": "appointment",
+      "legacy_id": 500063,
+      "type": "Reason longer than 200 characters",
+      "expected_issue": "reason_truncated",
+      "detail": "REASON is 297 characters"
+    },
+    {
+      "id": "PI-003",
+      "entity": "appointment",
+      "legacy_id": 500122,
+      "type": "Appointment outside clinic hours",
+      "expected_issue": "outside_clinic_hours",
+      "detail": "APPT_TIME 12:00 PM"
+    },
+    {
+      "id": "PI-004",
+      "entity": "appointment",
+      "legacy_id": 500165,
+      "type": "Provider name text disagrees with provider ID",
+      "expected_issue": "provider_name_mismatch",
+      "detail": "PROV_ID 103 but PROV_DISPLAY \"Reyes, Ana\""
+    },
+    {
+      "id": "PI-005",
+      "entity": "appointment",
+      "legacy_id": 500178,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"PEND\""
+    },
+    {
+      "id": "PI-006",
+      "entity": "appointment",
+      "legacy_id": 500228,
+      "type": "Provider name text disagrees with provider ID",
+      "expected_issue": "provider_name_mismatch",
+      "detail": "PROV_ID 103 but PROV_DISPLAY \"Reyes, Ana\""
+    },
+    {
+      "id": "PI-007",
+      "entity": "appointment",
+      "legacy_id": 500231,
+      "type": "Orphan appointment: unknown patient ID",
+      "expected_issue": "orphan_patient",
+      "detail": "PAT_ID not in patients.csv"
+    },
+    {
+      "id": "PI-008",
+      "entity": "appointment",
+      "legacy_id": 500279,
+      "type": "Orphan appointment: unknown provider ID",
+      "expected_issue": "orphan_provider",
+      "detail": "PROV_ID 199 not in providers.csv"
+    },
+    {
+      "id": "PI-009",
+      "entity": "appointment",
+      "legacy_id": 500288,
+      "type": "Orphan appointment: unknown provider ID",
+      "expected_issue": "orphan_provider",
+      "detail": "PROV_ID 199 not in providers.csv"
+    },
+    {
+      "id": "PI-010",
+      "entity": "appointment",
+      "legacy_id": 500328,
+      "type": "Reason longer than 200 characters",
+      "expected_issue": "reason_truncated",
+      "detail": "REASON is 295 characters"
+    },
+    {
+      "id": "PI-011",
+      "entity": "appointment",
+      "legacy_id": 500340,
+      "type": "Double-booked slot",
+      "expected_issue": "slot_conflict",
+      "detail": "Same provider and time as an earlier booking (2027-01-29 11:00 AM)"
+    },
+    {
+      "id": "PI-012",
+      "entity": "appointment",
+      "legacy_id": 500356,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"TEL\""
+    },
+    {
+      "id": "PI-013",
+      "entity": "appointment",
+      "legacy_id": 500381,
+      "type": "Appointment dated before go-live (should not be in a future-appointments export)",
+      "expected_issue": "before_cutover",
+      "detail": "APPT_DATE 12/24/2026"
+    },
+    {
+      "id": "PI-014",
+      "entity": "appointment",
+      "legacy_id": 500383,
+      "type": "Appointment dated before go-live (should not be in a future-appointments export)",
+      "expected_issue": "before_cutover",
+      "detail": "APPT_DATE 12/24/2026"
+    },
+    {
+      "id": "PI-015",
+      "entity": "appointment",
+      "legacy_id": 500384,
+      "type": "Appointment dated before go-live (should not be in a future-appointments export)",
+      "expected_issue": "before_cutover",
+      "detail": "APPT_DATE 12/26/2026"
+    },
+    {
+      "id": "PI-016",
+      "entity": "appointment",
+      "legacy_id": 500388,
+      "type": "Appointment dated before go-live (should not be in a future-appointments export)",
+      "expected_issue": "before_cutover",
+      "detail": "APPT_DATE 12/30/2026"
+    },
+    {
+      "id": "PI-017",
+      "entity": "appointment",
+      "legacy_id": 500390,
+      "type": "Appointment dated before go-live (should not be in a future-appointments export)",
+      "expected_issue": "before_cutover",
+      "detail": "APPT_DATE 01/05/2027"
+    },
+    {
+      "id": "PI-018",
+      "entity": "appointment",
+      "legacy_id": 500436,
+      "type": "Future appointment with a retired provider",
+      "expected_issue": "provider_not_loaded",
+      "detail": "PROV_ID 105 is inactive (ACTIVE = N)"
+    },
+    {
+      "id": "PI-019",
+      "entity": "appointment",
+      "legacy_id": 500483,
+      "type": "Orphan appointment: unknown patient ID",
+      "expected_issue": "orphan_patient",
+      "detail": "PAT_ID not in patients.csv"
+    },
+    {
+      "id": "PI-020",
+      "entity": "appointment",
+      "legacy_id": 500570,
+      "type": "Double-booked slot (hidden until provider records are merged)",
+      "expected_issue": "slot_conflict",
+      "detail": "Same provider and time as an earlier booking (2027-01-20 09:00 AM)"
+    },
+    {
+      "id": "PI-021",
+      "entity": "appointment",
+      "legacy_id": 500589,
+      "type": "Reason longer than 200 characters",
+      "expected_issue": "reason_truncated",
+      "detail": "REASON is 205 characters"
+    },
+    {
+      "id": "PI-022",
+      "entity": "appointment",
+      "legacy_id": 500784,
+      "type": "Double-booked slot (hidden until provider records are merged)",
+      "expected_issue": "slot_conflict",
+      "detail": "Same provider and time as an earlier booking (2027-01-27 04:00 PM)"
+    },
+    {
+      "id": "PI-023",
+      "entity": "appointment",
+      "legacy_id": 500788,
+      "type": "Appointment outside clinic hours",
+      "expected_issue": "outside_clinic_hours",
+      "detail": "APPT_TIME 06:30 PM"
+    },
+    {
+      "id": "PI-024",
+      "entity": "appointment",
+      "legacy_id": 500821,
+      "type": "Orphan appointment: unknown patient ID",
+      "expected_issue": "orphan_patient",
+      "detail": "PAT_ID not in patients.csv"
+    },
+    {
+      "id": "PI-025",
+      "entity": "appointment",
+      "legacy_id": 501030,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"TEL\""
+    },
+    {
+      "id": "PI-026",
+      "entity": "appointment",
+      "legacy_id": 501034,
+      "type": "Appointment outside clinic hours",
+      "expected_issue": "outside_clinic_hours",
+      "detail": "APPT_TIME 06:30 AM"
+    },
+    {
+      "id": "PI-027",
+      "entity": "appointment",
+      "legacy_id": 501157,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"PEND\""
+    },
+    {
+      "id": "PI-028",
+      "entity": "appointment",
+      "legacy_id": 501271,
+      "type": "Double-booked slot",
+      "expected_issue": "slot_conflict",
+      "detail": "Same provider and time as an earlier booking (2027-02-11 04:00 PM)"
+    },
+    {
+      "id": "PI-029",
+      "entity": "appointment",
+      "legacy_id": 501444,
+      "type": "Appointment outside clinic hours",
+      "expected_issue": "outside_clinic_hours",
+      "detail": "APPT_TIME 07:00 AM"
+    },
+    {
+      "id": "PI-030",
+      "entity": "appointment",
+      "legacy_id": 501491,
+      "type": "Orphan appointment: unknown patient ID",
+      "expected_issue": "orphan_patient",
+      "detail": "PAT_ID not in patients.csv"
+    },
+    {
+      "id": "PI-031",
+      "entity": "appointment",
+      "legacy_id": 501545,
+      "type": "Orphan appointment: unknown patient ID",
+      "expected_issue": "orphan_patient",
+      "detail": "PAT_ID not in patients.csv"
+    },
+    {
+      "id": "PI-032",
+      "entity": "appointment",
+      "legacy_id": 501633,
+      "type": "Reason longer than 200 characters",
+      "expected_issue": "reason_truncated",
+      "detail": "REASON is 235 characters"
+    },
+    {
+      "id": "PI-033",
+      "entity": "appointment",
+      "legacy_id": 501734,
+      "type": "Future appointment with a retired provider",
+      "expected_issue": "provider_not_loaded",
+      "detail": "PROV_ID 105 is inactive (ACTIVE = N)"
+    },
+    {
+      "id": "PI-034",
+      "entity": "appointment",
+      "legacy_id": 501787,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"PEND\""
+    },
+    {
+      "id": "PI-035",
+      "entity": "appointment",
+      "legacy_id": 501865,
+      "type": "Reason longer than 200 characters",
+      "expected_issue": "reason_truncated",
+      "detail": "REASON is 265 characters"
+    },
+    {
+      "id": "PI-036",
+      "entity": "appointment",
+      "legacy_id": 502006,
+      "type": "Double-booked slot",
+      "expected_issue": "slot_conflict",
+      "detail": "Same provider and time as an earlier booking (2027-03-02 01:00 PM)"
+    },
+    {
+      "id": "PI-037",
+      "entity": "appointment",
+      "legacy_id": 502054,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"WL\""
+    },
+    {
+      "id": "PI-038",
+      "entity": "appointment",
+      "legacy_id": 502087,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"WL\""
+    },
+    {
+      "id": "PI-039",
+      "entity": "appointment",
+      "legacy_id": 502091,
+      "type": "Orphan appointment: unknown patient ID",
+      "expected_issue": "orphan_patient",
+      "detail": "PAT_ID not in patients.csv"
+    },
+    {
+      "id": "PI-040",
+      "entity": "appointment",
+      "legacy_id": 502180,
+      "type": "Future appointment with a retired provider",
+      "expected_issue": "provider_not_loaded",
+      "detail": "PROV_ID 105 is inactive (ACTIVE = N)"
+    },
+    {
+      "id": "PI-041",
+      "entity": "appointment",
+      "legacy_id": 502266,
+      "type": "Future appointment with a retired provider",
+      "expected_issue": "provider_not_loaded",
+      "detail": "PROV_ID 105 is inactive (ACTIVE = N)"
+    },
+    {
+      "id": "PI-042",
+      "entity": "appointment",
+      "legacy_id": 502278,
+      "type": "Orphan appointment: unknown provider ID",
+      "expected_issue": "orphan_provider",
+      "detail": "PROV_ID 199 not in providers.csv"
+    },
+    {
+      "id": "PI-043",
+      "entity": "appointment",
+      "legacy_id": 502353,
+      "type": "Status code with no match in the new system",
+      "expected_issue": "status_unmapped",
+      "detail": "STATUS_CD \"WL\""
+    },
+    {
+      "id": "PI-044",
+      "entity": "appointment",
+      "legacy_id": 502367,
+      "type": "Provider name text disagrees with provider ID",
+      "expected_issue": "provider_name_mismatch",
+      "detail": "PROV_ID 102 but PROV_DISPLAY \"Lee, Jordan\""
+    },
+    {
+      "id": "PI-045",
+      "entity": "appointment",
+      "legacy_id": 502375,
+      "type": "Future appointment with a retired provider",
+      "expected_issue": "provider_not_loaded",
+      "detail": "PROV_ID 105 is inactive (ACTIVE = N)"
+    },
+    {
+      "id": "PI-046",
+      "entity": "appointment",
+      "legacy_id": 502478,
+      "type": "Double-booked slot",
+      "expected_issue": "slot_conflict",
+      "detail": "Same provider and time as an earlier booking (2027-03-12 02:00 PM)"
+    },
+    {
+      "id": "PI-047",
+      "entity": "patient",
+      "legacy_id": 10074,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"+1 847 555 0191\""
+    },
+    {
+      "id": "PI-048",
+      "entity": "patient",
+      "legacy_id": 10077,
+      "type": "Invalid or missing phone",
+      "expected_issue": "phone_invalid",
+      "detail": "HOME_PHONE \"312-555-014\""
+    },
+    {
+      "id": "PI-049",
+      "entity": "patient",
+      "legacy_id": 10080,
+      "type": "Invalid email format",
+      "expected_issue": "email_invalid",
+      "detail": "EMAIL \"blake.underwood@example\""
+    },
+    {
+      "id": "PI-050",
+      "entity": "patient",
+      "legacy_id": 10095,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"+1 630 555 0164\""
+    },
+    {
+      "id": "PI-051",
+      "entity": "patient",
+      "legacy_id": 10097,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"815 555 0172\""
+    },
+    {
+      "id": "PI-052",
+      "entity": "patient",
+      "legacy_id": 10102,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"8475550159\""
+    },
+    {
+      "id": "PI-053",
+      "entity": "patient",
+      "legacy_id": 10144,
+      "type": "Date of birth in the future",
+      "expected_issue": "dob_out_of_range",
+      "detail": "DOB 12/19/2033 (likely a typo for 1933)"
+    },
+    {
+      "id": "PI-054",
+      "entity": "patient",
+      "legacy_id": 10147,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"+1 815 555 0172\""
+    },
+    {
+      "id": "PI-055",
+      "entity": "patient",
+      "legacy_id": 10170,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"+1 847 555 0153\""
+    },
+    {
+      "id": "PI-056",
+      "entity": "patient",
+      "legacy_id": 10175,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"773 555 0101\""
+    },
+    {
+      "id": "PI-057",
+      "entity": "patient",
+      "legacy_id": 10185,
+      "type": "Date of birth in the future",
+      "expected_issue": "dob_out_of_range",
+      "detail": "DOB 03/26/2036 (likely a typo for 1936)"
+    },
+    {
+      "id": "PI-058",
+      "entity": "patient",
+      "legacy_id": 10196,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"312 555 0146\""
+    },
+    {
+      "id": "PI-059",
+      "entity": "patient",
+      "legacy_id": 10206,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"1-773-555-0199\""
+    },
+    {
+      "id": "PI-060",
+      "entity": "patient",
+      "legacy_id": 10209,
+      "type": "Date of birth in the future",
+      "expected_issue": "dob_out_of_range",
+      "detail": "DOB 10/20/2038 (likely a typo for 1938)"
+    },
+    {
+      "id": "PI-061",
+      "entity": "patient",
+      "legacy_id": 10237,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"7735550109\""
+    },
+    {
+      "id": "PI-062",
+      "entity": "patient",
+      "legacy_id": 10240,
+      "type": "Missing email",
+      "expected_issue": "email_missing",
+      "detail": "EMAIL is blank"
+    },
+    {
+      "id": "PI-063",
+      "entity": "patient",
+      "legacy_id": 10254,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"(630) 555-0138\""
+    },
+    {
+      "id": "PI-064",
+      "entity": "patient",
+      "legacy_id": 10259,
+      "type": "Date of birth is not a real date",
+      "expected_issue": "dob_invalid",
+      "detail": "DOB 13/05/1990"
+    },
+    {
+      "id": "PI-065",
+      "entity": "patient",
+      "legacy_id": 10272,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"8475550147\""
+    },
+    {
+      "id": "PI-066",
+      "entity": "patient",
+      "legacy_id": 10276,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"708.555.0118\""
+    },
+    {
+      "id": "PI-067",
+      "entity": "patient",
+      "legacy_id": 10309,
+      "type": "Invalid email format",
+      "expected_issue": "email_invalid",
+      "detail": "EMAIL \"wren..pereiraexample.com\""
+    },
+    {
+      "id": "PI-068",
+      "entity": "patient",
+      "legacy_id": 10327,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"708.555.0105\""
+    },
+    {
+      "id": "PI-069",
+      "entity": "patient",
+      "legacy_id": 10334,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"7735550101\""
+    },
+    {
+      "id": "PI-070",
+      "entity": "patient",
+      "legacy_id": 10343,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"(630) 555-0194\""
+    },
+    {
+      "id": "PI-071",
+      "entity": "patient",
+      "legacy_id": 10359,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"630.555.0118\""
+    },
+    {
+      "id": "PI-072",
+      "entity": "patient",
+      "legacy_id": 10372,
+      "type": "Invalid or missing phone",
+      "expected_issue": "phone_invalid",
+      "detail": "HOME_PHONE \"N/A\""
+    },
+    {
+      "id": "PI-073",
+      "entity": "patient",
+      "legacy_id": 10379,
+      "type": "Date of birth in the future",
+      "expected_issue": "dob_out_of_range",
+      "detail": "DOB 04/19/2037 (likely a typo for 1937)"
+    },
+    {
+      "id": "PI-074",
+      "entity": "patient",
+      "legacy_id": 10388,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"708.555.0181\""
+    },
+    {
+      "id": "PI-075",
+      "entity": "patient",
+      "legacy_id": 10390,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"6305550197\""
+    },
+    {
+      "id": "PI-076",
+      "entity": "patient",
+      "legacy_id": 10429,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"+1 815 555 0110\""
+    },
+    {
+      "id": "PI-077",
+      "entity": "patient",
+      "legacy_id": 10432,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"+1 630 555 0182\""
+    },
+    {
+      "id": "PI-078",
+      "entity": "patient",
+      "legacy_id": 10465,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"(773) 555-0123\""
+    },
+    {
+      "id": "PI-079",
+      "entity": "patient",
+      "legacy_id": 10535,
+      "type": "Missing email",
+      "expected_issue": "email_missing",
+      "detail": "EMAIL is blank"
+    },
+    {
+      "id": "PI-080",
+      "entity": "patient",
+      "legacy_id": 10537,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"1-708-555-0153\""
+    },
+    {
+      "id": "PI-081",
+      "entity": "patient",
+      "legacy_id": 10552,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"847 555 0141\""
+    },
+    {
+      "id": "PI-082",
+      "entity": "patient",
+      "legacy_id": 10563,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"+1 815 555 0109\""
+    },
+    {
+      "id": "PI-083",
+      "entity": "patient",
+      "legacy_id": 10585,
+      "type": "Invalid or missing phone",
+      "expected_issue": "phone_invalid",
+      "detail": "HOME_PHONE \"555-0142\""
+    },
+    {
+      "id": "PI-084",
+      "entity": "patient",
+      "legacy_id": 10609,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"630.555.0156\""
+    },
+    {
+      "id": "PI-085",
+      "entity": "patient",
+      "legacy_id": 10612,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"1-708-555-0185\""
+    },
+    {
+      "id": "PI-086",
+      "entity": "patient",
+      "legacy_id": 10614,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"847.555.0108\""
+    },
+    {
+      "id": "PI-087",
+      "entity": "patient",
+      "legacy_id": 10643,
+      "type": "Invalid email format",
+      "expected_issue": "email_invalid",
+      "detail": "EMAIL \"iris@@example.org\""
+    },
+    {
+      "id": "PI-088",
+      "entity": "patient",
+      "legacy_id": 10648,
+      "type": "Missing email",
+      "expected_issue": "email_missing",
+      "detail": "EMAIL is blank"
+    },
+    {
+      "id": "PI-089",
+      "entity": "patient",
+      "legacy_id": 10652,
+      "type": "Missing email",
+      "expected_issue": "email_missing",
+      "detail": "EMAIL is blank"
+    },
+    {
+      "id": "PI-090",
+      "entity": "patient",
+      "legacy_id": 10657,
+      "type": "Invalid email format",
+      "expected_issue": "email_invalid",
+      "detail": "EMAIL \"seth at example.com\""
+    },
+    {
+      "id": "PI-091",
+      "entity": "patient",
+      "legacy_id": 10688,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"630.555.0153\""
+    },
+    {
+      "id": "PI-092",
+      "entity": "patient",
+      "legacy_id": 10694,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"630 555 0105\""
+    },
+    {
+      "id": "PI-093",
+      "entity": "patient",
+      "legacy_id": 10698,
+      "type": "Invalid or missing phone",
+      "expected_issue": "phone_invalid",
+      "detail": "HOME_PHONE \"\""
+    },
+    {
+      "id": "PI-094",
+      "entity": "patient",
+      "legacy_id": 10714,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"(312) 555-0196\""
+    },
+    {
+      "id": "PI-095",
+      "entity": "patient",
+      "legacy_id": 10734,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"773.555.0141\""
+    },
+    {
+      "id": "PI-096",
+      "entity": "patient",
+      "legacy_id": 10757,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"1-312-555-0150\""
+    },
+    {
+      "id": "PI-097",
+      "entity": "patient",
+      "legacy_id": 10772,
+      "type": "Date of birth is not a real date",
+      "expected_issue": "dob_invalid",
+      "detail": "DOB 02/30/1988"
+    },
+    {
+      "id": "PI-098",
+      "entity": "patient",
+      "legacy_id": 10776,
+      "type": "Invalid or missing phone",
+      "expected_issue": "phone_invalid",
+      "detail": "HOME_PHONE \"31255501422\""
+    },
+    {
+      "id": "PI-099",
+      "entity": "patient",
+      "legacy_id": 10787,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"708.555.0117\""
+    },
+    {
+      "id": "PI-100",
+      "entity": "patient",
+      "legacy_id": 10791,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"815.555.0103\""
+    },
+    {
+      "id": "PI-101",
+      "entity": "patient",
+      "legacy_id": 10797,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"847 555 0122\""
+    },
+    {
+      "id": "PI-102",
+      "entity": "patient",
+      "legacy_id": 10835,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"708 555 0191\""
+    },
+    {
+      "id": "PI-103",
+      "entity": "patient",
+      "legacy_id": 10842,
+      "type": "Invalid email format",
+      "expected_issue": "email_invalid",
+      "detail": "EMAIL \"@example.com\""
+    },
+    {
+      "id": "PI-104",
+      "entity": "patient",
+      "legacy_id": 10853,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"815 555 0116\""
+    },
+    {
+      "id": "PI-105",
+      "entity": "patient",
+      "legacy_id": 10859,
+      "type": "Missing email",
+      "expected_issue": "email_missing",
+      "detail": "EMAIL is blank"
+    },
+    {
+      "id": "PI-106",
+      "entity": "patient",
+      "legacy_id": 10862,
+      "type": "Invalid email format",
+      "expected_issue": "email_invalid",
+      "detail": "EMAIL \"iris mbeki@example.net\""
+    },
+    {
+      "id": "PI-107",
+      "entity": "patient",
+      "legacy_id": 10878,
+      "type": "Invalid email format",
+      "expected_issue": "email_invalid",
+      "detail": "EMAIL \"avery.farrow@\""
+    },
+    {
+      "id": "PI-108",
+      "entity": "patient",
+      "legacy_id": 10902,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"1-630-555-0141\""
+    },
+    {
+      "id": "PI-109",
+      "entity": "patient",
+      "legacy_id": 10915,
+      "type": "Missing email",
+      "expected_issue": "email_missing",
+      "detail": "EMAIL is blank"
+    },
+    {
+      "id": "PI-110",
+      "entity": "patient",
+      "legacy_id": 10939,
+      "type": "Phone in a non-standard format (fixable)",
+      "expected_issue": "phone_reformatted",
+      "detail": "HOME_PHONE \"7735550112\""
+    },
+    {
+      "id": "PI-111",
+      "entity": "patient",
+      "legacy_id": 19007,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10446; EMAIL \"FARAH.IWASAKI@EXAMPLE.NET\""
+    },
+    {
+      "id": "PI-112",
+      "entity": "patient",
+      "legacy_id": 19014,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10899; EMAIL \" esme.underwood@example.org\""
+    },
+    {
+      "id": "PI-113",
+      "entity": "patient",
+      "legacy_id": 19017,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10661; EMAIL \"dmitri.ashford@example.net \""
+    },
+    {
+      "id": "PI-114",
+      "entity": "patient",
+      "legacy_id": 19023,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10246; EMAIL \"Dana.rasmussen@example.org\""
+    },
+    {
+      "id": "PI-115",
+      "entity": "patient",
+      "legacy_id": 19028,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10560; EMAIL \"RHEA.PEREIRA@example.com\""
+    },
+    {
+      "id": "PI-116",
+      "entity": "patient",
+      "legacy_id": 19036,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10604; EMAIL \"  Aaron.jansen@example.org\""
+    },
+    {
+      "id": "PI-117",
+      "entity": "patient",
+      "legacy_id": 19043,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10729; EMAIL \"esme.yilmaz@EXAMPLE.ORG\""
+    },
+    {
+      "id": "PI-118",
+      "entity": "patient",
+      "legacy_id": 19051,
+      "type": "Duplicate patient (same person; email differs only by case or spaces)",
+      "expected_issue": "duplicate_merged",
+      "detail": "Duplicate of 10680; EMAIL \"URIEL.HOLLOWAY@EXAMPLE.NET \""
+    },
+    {
+      "id": "PI-119",
+      "entity": "patient",
+      "legacy_id": 19059,
+      "type": "Possible duplicate (same name and date of birth, different email)",
+      "expected_issue": "possible_duplicate",
+      "detail": "Same name and DOB as 10181"
+    },
+    {
+      "id": "PI-120",
+      "entity": "patient",
+      "legacy_id": 19065,
+      "type": "Possible duplicate (same name and date of birth, different email)",
+      "expected_issue": "possible_duplicate",
+      "detail": "Same name and DOB as 10624"
+    },
+    {
+      "id": "PI-121",
+      "entity": "patient",
+      "legacy_id": 19068,
+      "type": "Possible duplicate (same name and date of birth, different email)",
+      "expected_issue": "possible_duplicate",
+      "detail": "Same name and DOB as 10100"
+    },
+    {
+      "id": "PI-122",
+      "entity": "patient",
+      "legacy_id": 19072,
+      "type": "Possible duplicate (same name and date of birth, different email)",
+      "expected_issue": "possible_duplicate",
+      "detail": "Same name and DOB as 10104"
+    },
+    {
+      "id": "PI-123",
+      "entity": "patient",
+      "legacy_id": 19080,
+      "type": "Possible duplicate (same name and date of birth, different email)",
+      "expected_issue": "possible_duplicate",
+      "detail": "Same name and DOB as 10302"
+    },
+    {
+      "id": "PI-124",
+      "entity": "patient",
+      "legacy_id": 19089,
+      "type": "Email shared with a different patient (family member)",
+      "expected_issue": "email_shared",
+      "detail": "Shares EMAIL with 10848"
+    },
+    {
+      "id": "PI-125",
+      "entity": "patient",
+      "legacy_id": 19093,
+      "type": "Email shared with a different patient (family member)",
+      "expected_issue": "email_shared",
+      "detail": "Shares EMAIL with 10617"
+    },
+    {
+      "id": "PI-126",
+      "entity": "patient",
+      "legacy_id": 19101,
+      "type": "Email shared with a different patient (family member)",
+      "expected_issue": "email_shared",
+      "detail": "Shares EMAIL with 10082"
+    },
+    {
+      "id": "PI-127",
+      "entity": "provider",
+      "legacy_id": 104,
+      "type": "Same provider entered twice under different names",
+      "expected_issue": "provider_duplicate_merged",
+      "detail": "\"Dr. Ana Reyes\" (104) is the same person as \"REYES, ANA MD\" (101)"
+    },
+    {
+      "id": "PI-128",
+      "entity": "provider",
+      "legacy_id": 105,
+      "type": "Retired provider still in the export",
+      "expected_issue": "provider_inactive",
+      "detail": "ACTIVE = N"
+    }
+  ]
+}
